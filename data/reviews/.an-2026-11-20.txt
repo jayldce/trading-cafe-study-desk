@@ -1,0 +1,56 @@
+
+=== 2026-11-20: trend day up · O 25,367.90 H 25,808.75 (15:06) L 25,353.85 (09:15) C 25,800.60 · range 454.9 · gap -146.4
+prev (2026-11-19): H 25,514.30 L 25,104.80 C 25,514.30 · OR 25,353.85–25,490.75
+equal highs: [(25541.75, 25543.35, ['09:54', '10:24']), (25745.75, 25746.8, ['12:51', '13:48'])]
+equal lows: [(25722.2, 25725.15, ['13:51', '14:03', '14:45'])]
+pools:
+  previous-day high                           25,514.30  poke  09:46 by 8.3 09:47
+  opening-range high                          25,490.75  poke  09:43 by 31.8 09:47
+  previous-day close (gap fill)               25,514.30  poke  09:46 by 8.3 09:47
+  equal highs 25,541.8–25,543.3               25,543.35  poke  10:37 by 6.5 
+  equal highs 25,745.8–25,746.8               25,746.80  poke  14:00 by 4.8 
+  round number 25,400                         25,400.00  break 09:15 by 90.8 
+  round number 25,500                         25,500.00  break 09:45 by 22.6 
+  round number 25,600                         25,600.00  break 11:55 by 23.6 
+  round number 25,700                         25,700.00  sweep 12:29 by 5.2 
+  round number 25,800                         25,800.00  poke  15:05 by 8.8 15:10
+displacement: [('09:47', 'down', 40.2, 2.1), ('11:46', 'down', 19.5, 2.4), ('12:22', 'up', 19.8, 2.2), ('12:44', 'down', 32.7, 3.3), ('15:03', 'up', 19.6, 2.0), ('15:10', 'down', 19.5, 2.0)]
+FVGs (>=6 or from displacement):
+  09:16 bull 25,418.4–25,427.8 (9.4) touch 09:26 fill 09:26
+  09:25 bear 25,439.7–25,455.8 (16.1) touch 09:28 fill 09:28
+  09:43 bull 25,473.2–25,483.8 (10.6) touch 09:47 fill None
+  09:45 bull 25,499.7–25,511.3 (11.6) touch 09:47 fill 09:47
+  09:47 bear 25,495.7–25,511.3 (15.6) touch 09:49 fill 09:50
+  09:49 bull 25,495.7–25,502.4 (6.7) touch 10:05 fill 10:17
+  09:50 bull 25,507.2–25,516.4 (9.2) touch 10:02 fill 10:03
+  10:02 bear 25,519.1–25,528.8 (9.7) touch 10:04 fill 10:24
+  10:07 bull 25,507.0–25,513.8 (6.8) touch 10:09 fill 10:09
+  10:24 bull 25,518.3–25,527.5 (9.1) touch 10:26 fill 10:27
+  10:36 bull 25,522.0–25,531.8 (9.8) touch 10:38 fill 11:07
+  11:55 bull 25,589.5–25,597.9 (8.4) touch None fill None
+  11:56 bull 25,601.0–25,608.2 (7.2) touch None fill None
+  12:21 bull 25,650.6–25,658.0 (7.5) touch None fill None
+  12:22 bull 25,658.7–25,673.0 (14.3) touch None fill None
+  12:23 bull 25,677.8–25,685.0 (7.2) touch 12:26 fill None
+  12:39 bull 25,715.0–25,724.5 (9.5) touch 12:44 fill 12:44
+  12:44 bear 25,716.2–25,730.1 (13.9) touch 12:46 fill 12:49
+  13:39 bull 25,714.5–25,724.1 (9.5) touch 13:51 fill None
+  14:02 bear 25,738.4–25,745.2 (6.8) touch 14:04 fill 14:06
+  14:06 bull 25,731.5–25,742.0 (10.4) touch 14:32 fill 14:46
+  14:50 bull 25,741.4–25,747.8 (6.4) touch None fill None
+  14:51 bull 25,752.1–25,759.8 (7.7) touch 14:55 fill None
+  15:03 bull 25,779.6–25,793.5 (13.8) touch 15:07 fill 15:10
+  15:10 bear 25,789.8–25,793.8 (4.1) touch 15:12 fill None
+events:
+  1. 09:15 25,353.85  day low 25,353.85
+  2. 09:43 25,522.60  poke through the opening-range high, reversal candle 09:47; poke through the previous-day high, reversal candle 09:47; poke through the previous-day close (gap fill), reversal candle 09:47
+  3. 11:46 25,554.15  impulse candle down (19.5 pts, 2.4x normal)
+  4. 12:22 25,677.85  impulse candle up (19.8 pts, 2.2x normal)
+  5. 12:29 25,705.25  sweep of the round number 25,700
+  6. 12:44 25,703.10  impulse candle down (32.7 pts, 3.3x normal)
+  7. 15:06 25,808.75  day high 25,808.75
+scanner signals:
+   1 09:59 G short entry 25,525.6 stop 25,539.3 (risk 13.8) -> stop   -1.00R at 10:01  | pullback into the bear gap 25,496–25,511 (09:47), filled to 25,511 and confirmed by the 09:58 candle
+   2 12:54 G short entry 25,722.6 stop 25,746.8 (risk 24.2) -> time   -0.18R at 13:39  | pullback into the bear gap 25,716–25,730 (12:44), filled to 25,730 and confirmed by the 12:52 candle
+  total 2 signals, 0 positive, net -1.18R
+his Nifty trades: [('09:25', '25450 PE 23-Nov', 'range-breakout-direct', 'win', '14.75'), ('10:19', 'CE strike not named 23-Nov', 'telegram-vip-call', 'unclear', ''), ('10:21', '25400 CE 23-Nov', 'base-reversal-aggressive-or-confirm', 'win', '34.21'), ('10:44', '25400 CE 23-Nov', 'trend-re-entry', 'win', '26.74'), ('12:12', '25700 PE 23-Nov', 'base-reversal-aggressive-or-confirm', 'loss', '-8.9'), ('12:22', '25550 CE 23-Nov', 'consolidation-breakout-followup', 'win', '64.33'), ('12:39', '25550 CE 23-Nov', 'trend-re-entry', 'win', '20.56')]

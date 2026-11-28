@@ -1,0 +1,74 @@
+
+=== 2026-11-25: mixed day · O 25,658.35 H 25,951.65 (11:46) L 25,620.20 (09:15) C 25,819.25 · range 331.5 · gap +291.9
+prev (2026-11-23): H 25,991.95 L 25,344.30 C 25,366.40 · OR 25,620.20–25,775.50
+equal highs: [(25782.35, 25786.45, ['14:00', '15:00'])]
+equal lows: []
+pools:
+  opening-range high                          25,775.50  break 09:30 by 15.2 09:38
+  equal highs 25,782.3–25,786.5               25,786.45  break 15:10 by 20.5 
+  round number 25,700                         25,700.00  break 09:15 by 56.0 
+  round number 25,800                         25,800.00  poke  10:19 by 17.7 
+  round number 25,900                         25,900.00  break 11:02 by 14.1 12:09
+displacement: [('09:38', 'down', 42.8, 2.4), ('12:09', 'down', 26.4, 2.4), ('12:30', 'down', 31.0, 2.3), ('12:35', 'up', 35.8, 2.1), ('12:57', 'down', 36.6, 2.8), ('13:05', 'down', 33.7, 2.0), ('13:59', 'up', 30.0, 2.5), ('14:01', 'up', 35.2, 2.5), ('14:22', 'down', 28.0, 2.2), ('14:59', 'down', 20.6, 2.1), ('15:00', 'up', 22.3, 2.1)]
+FVGs (>=6 or from displacement):
+  09:27 bull 25,731.0–25,744.8 (13.8) touch 09:38 fill 09:46
+  09:28 bull 25,745.9–25,759.9 (14.0) touch 09:38 fill 09:38
+  09:38 bear 25,756.0–25,769.5 (13.5) touch 09:40 fill 09:41
+  09:50 bull 25,742.7–25,766.4 (23.8) touch 09:52 fill 10:03
+  10:03 bear 25,744.8–25,753.8 (9.0) touch 10:05 fill 10:06
+  10:13 bull 25,745.0–25,754.3 (9.2) touch 12:52 fill 12:53
+  10:14 bull 25,754.9–25,765.5 (10.7) touch 10:16 fill 12:52
+  10:17 bull 25,775.8–25,783.0 (7.2) touch 10:22 fill 10:22
+  10:18 bull 25,790.1–25,796.7 (6.6) touch 10:20 fill 10:21
+  10:21 bear 25,789.0–25,796.5 (7.4) touch 10:24 fill 10:25
+  10:22 bear 25,778.0–25,786.7 (8.6) touch 10:24 fill 10:24
+  10:39 bull 25,825.3–25,839.0 (13.8) touch 10:41 fill 10:43
+  10:55 bull 25,853.6–25,864.2 (10.6) touch 10:57 fill 12:30
+  10:59 bull 25,871.8–25,878.8 (6.9) touch 12:10 fill 12:10
+  11:00 bull 25,879.5–25,888.4 (8.8) touch 12:09 fill 12:10
+  11:02 bull 25,895.5–25,902.2 (6.7) touch 11:05 fill 12:04
+  11:17 bull 25,927.2–25,934.3 (7.1) touch 11:19 fill 11:21
+  11:59 bear 25,911.5–25,919.9 (8.3) touch 12:07 fill None
+  12:09 bear 25,883.3–25,904.4 (21.1) touch 12:12 fill 12:16
+  12:10 bear 25,872.5–25,881.0 (8.4) touch 12:12 fill 12:12
+  12:12 bull 25,872.5–25,881.3 (8.8) touch 12:26 fill 12:30
+  12:25 bear 25,888.4–25,899.7 (11.3) touch 12:27 fill 12:28
+  12:29 bear 25,884.6–25,894.1 (9.5) touch None fill None
+  12:30 bear 25,853.5–25,881.8 (28.2) touch None fill None
+  12:38 bear 25,807.2–25,816.7 (9.4) touch None fill None
+  12:39 bear 25,791.2–25,806.2 (15.0) touch 15:10 fill 15:12
+  12:57 bear 25,713.6–25,737.0 (23.4) touch 12:59 fill 13:31
+  13:06 bear 25,682.8–25,693.7 (10.8) touch 13:24 fill 13:28
+  13:15 bear 25,644.2–25,651.2 (7.0) touch 13:17 fill 13:19
+  13:19 bull 25,645.5–25,666.2 (20.7) touch 13:21 fill None
+  13:30 bull 25,704.7–25,727.8 (23.1) touch 13:34 fill 13:35
+  13:34 bear 25,717.7–25,735.0 (17.3) touch 13:42 fill 14:00
+  13:35 bear 25,706.9–25,715.0 (8.0) touch 13:39 fill 13:42
+  13:36 bear 25,692.8–25,700.6 (7.8) touch 13:38 fill 13:39
+  13:42 bull 25,709.9–25,720.0 (10.1) touch 13:45 fill 13:47
+  13:59 bull 25,702.2–25,729.0 (26.9) touch 14:08 fill None
+  14:00 bull 25,729.0–25,737.2 (8.3) touch 14:06 fill 14:08
+  14:01 bull 25,750.8–25,759.8 (9.1) touch 14:03 fill 14:04
+  14:03 bear 25,753.2–25,759.8 (6.7) touch 14:05 fill 14:10
+  14:09 bull 25,741.0–25,752.4 (11.5) touch 14:11 fill 14:22
+  14:22 bear 25,737.0–25,755.3 (18.4) touch 14:24 fill 14:34
+  14:37 bear 25,745.2–25,756.2 (11.0) touch 14:46 fill 14:52
+  15:10 bull 25,786.5–25,797.5 (11.0) touch 15:12 fill 15:14
+events:
+  1. 09:15 25,620.20  day low 25,620.20
+  2. 09:30 25,790.70  break of the opening-range high
+  3. 09:38 25,743.50  that break failed: back through the opening-range high
+  4. 11:46 25,951.65  day high 25,951.65
+  5. 12:57 25,710.45  impulse candle down (36.6 pts, 2.8x normal)
+  6. 13:59 25,728.95  impulse candle up (30.0 pts, 2.5x normal); impulse candle up (35.2 pts, 2.5x normal)
+  7. 15:10 25,806.90  break of the equal highs 25,782.3–25,786.5
+scanner signals:
+   1 09:38 S short entry 25,743.5 stop 25,780.9 (risk 37.4) -> stop   -1.00R at 09:51  | sweep of the opening-range high, then a 42.8-pt reversal candle
+   2 09:43 G short entry 25,746.0 stop 25,775.3 (risk 29.3) -> stop   -1.00R at 09:51  | pullback into the bear gap 25,756–25,769 (09:38), filled to 25,769 and confirmed by the 09:42 candle
+   3 12:09 S short entry 25,881.9 stop 25,915.6 (risk 33.7) -> target +2.00R at 12:33  | sweep of the round number 25,900, then a 26.4-pt reversal candle
+   4 13:05 S short entry 25,693.8 stop 25,728.3 (risk 34.5) -> stop   -1.00R at 13:30  | sweep of the round number 25,700, then a 33.7-pt reversal candle
+   5 13:34 G short entry 25,730.0 stop 25,753.7 (risk 23.7) -> target +2.00R at 13:37  | pullback into the bear gap 25,714–25,737 (12:57), filled to 25,737 and confirmed by the 13:32 candle
+   6 14:10 G long  entry 25,757.7 stop 25,744.2 (risk 13.5) -> stop   -1.00R at 14:22  | pullback into the bull gap 25,751–25,760 (14:01), filled to 25,751 and confirmed by the 14:05 candle
+   7 14:37 G short entry 25,755.7 stop 25,767.7 (risk 12.0) -> target +2.00R at 14:40  | pullback into the bear gap 25,737–25,755 (14:22), filled to 25,755 and confirmed by the 14:36 candle
+  total 7 signals, 3 positive, net +2.00R
+his Nifty trades: []

@@ -861,3 +861,58 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Trigger:** follow-up candle after the pin bar (93.54 → 190.34).
 **Seen:** [▶ 02:11:00](https://www.youtube.com/watch?v=_zTIpmgNH-Q&t=7860s) · [▶ 01:52:00](https://www.youtube.com/watch?v=_veaoignXMQ&t=6720s)
 
+### Stop-width gate: the pre-check before any setup (18–26 Nov)
+**What:** before judging a setup he measures how far the stop must be and skips it when it is wider than about 30–40 option points on a 250–300 premium (15–25 on Nifty), however good the picture.
+**Why it works:** a wide stop forces the quantity down until the reward no longer pays, and an entry on a big breakout candle is where late buyers sit, so the retrace that takes the stop is the usual outcome.
+**Qualifies when:** stop 15–40 pts against a target of 2.5x–5x (26-Nov 84200 CE: 247 / 226 / 431; 18-Nov put 343 / 308 / 409+489).
+**Disqualified when:** stop 45–90 pts (26-Nov 11:51 call 45–60, 12:54 put 90, 13:02 60; 25-Nov 60, 63, 75, 202), or reward under ~1:2, or the confirmation candle is so large it needs a 60-pt stop; then he waits for the pullback and a small candle.
+**Trigger:** none; it is a gate. He took exceptions and they lost (18-Nov 57-pt CE −40; 26-Nov 62-pt breakout ~−36).
+**Seen:** [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=3060s) · [▶ 26-Nov](https://www.youtube.com/watch?v=tttKzpfbIug&t=7740s) · [▶ 18-Nov](https://www.youtube.com/watch?v=pkfmjmFKvvw&t=16320s)
+
+### Early-morning running-candle entry (first 10–15 minutes only)
+**What:** at 09:20–09:30 he enters just above a named level or the last closed candle without waiting for the close, in reduced size, then trails fast.
+**Why it works:** the opening move is fast and one-directional, so waiting gives up most of it; the early stop is trailed to cost within minutes.
+**Qualifies when:** first 10–15 min, a named hurdle (82200 PE above 465; 25450 PE 155), reward at least ~1.7x risk, lots reduced.
+**Disqualified when:** after ~09:30 he reverts to close plus follow-up; stop 30–40 pts; the option sits under a supply zone (20-Nov 25400 CE under 212).
+**Trigger:** price takes out the level or the last closed candle high.
+**Seen:** [▶ 19-Nov](https://www.youtube.com/watch?v=ns6zb3H57gI&t=840s) · [▶ 20-Nov](https://www.youtube.com/watch?v=uEKTzSg1E8Q&t=780s) · [▶ 23-Nov](https://www.youtube.com/watch?v=C5e8z7Q6ets&t=12600s)
+
+### Do not trade the same pullback twice
+**What:** once a pullback entry has moved ~30 pts, later dips into that zone are retests, not new pullbacks; he allows two attempts at most.
+**Why it works:** the buyers who defended the zone have been paid; a later dip is more often a failing zone and arrives with a wider stop.
+**Qualifies when:** not applicable (skip rule); re-entry only over a fresh higher high or a strong candle above the prior high.
+**Disqualified when:** a third touch, or 35–50 pts already moved (25-Nov "third time mat jao"; 23-Nov "retest ki success aadhi hoti hai"; 19-Nov "pullback of the breakout is already traded").
+**Trigger:** none until a fresh higher high.
+**Seen:** [▶ 23-Nov](https://www.youtube.com/watch?v=C5e8z7Q6ets&t=2160s) · [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=11880s) · [▶ 19-Nov](https://www.youtube.com/watch?v=ns6zb3H57gI&t=9480s)
+
+### Visible breakout is the crowd's entry; trap first, then pullback
+**What:** an obvious breakout of a level everyone sees is where late buyers are trapped, so he waits for the shake-out and enters the pullback.
+**Why it works:** breakout buyers' stops sit at the base of the range; the retrace takes them and gives the next buyer a small, defined stop. Who is trapped: buyers of the first breakout candle, offside once price returns to the range.
+**Qualifies when:** a liquidity grab has already happened (stops under a consolidation taken) and a pullback zone exists within ~20–25 pts of risk with 100+ pts of target (26-Nov 84200 CE).
+**Disqualified when:** no shake-out below the level first; mid-market breakouts ("sabse tricky"); no green candle at the zone ("ignore it completely").
+**Trigger:** first small green candle in the zone, entry above its high, stop under its low.
+**Seen:** [▶ 26-Nov](https://www.youtube.com/watch?v=tttKzpfbIug&t=2160s) · [▶ 23-Nov](https://www.youtube.com/watch?v=C5e8z7Q6ets&t=12960s) · [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=1140s)
+
+### Mid-day breakouts spike and fizzle (18-Nov)
+**What:** breakouts between roughly 11:00 and 14:00 spike and fade; all three of 18-Nov's post-11:00 trades lost.
+**Why it works:** volume thins and big candles get no follow-up, so chasers are faded.
+**Qualifies when:** not applicable (a reason to wait).
+**Disqualified when:** a catalyst such as the European open arrives, or the stop is small.
+**Trigger:** not stated.
+**Seen:** [▶ 18-Nov](https://www.youtube.com/watch?v=pkfmjmFKvvw&t=7380s)
+
+### Right direction, dead OTM premium (jodi limit, 23-Nov)
+**What:** on an expiry day spot can fall hundreds of points while a far-OTM leg gains only Rs 7–8, so a jodi bought at 87 combined lost ~15.
+**Why it works:** theta outruns delta unless volatility expands; the nearer-money leg moves, the OTM leg does not.
+**Qualifies when:** this is an exit/avoid reason: premium not expanding with a new spot low.
+**Disqualified when:** premiums 70+ per leg, or a stop he cannot afford (Rs 2,600 on a 40-pt combined stop); he declined a second jodi while the first eroded.
+**Trigger:** exit when the option does not respond to a new spot low (13:57).
+**Seen:** [▶ 23-Nov](https://www.youtube.com/watch?v=C5e8z7Q6ets&t=17520s) · [▶ 19-Nov equal-premium jodi](https://www.youtube.com/watch?v=ns6zb3H57gI&t=17460s)
+
+### Guest (Trade Circuit): fair value gap as sell defence, 26-Nov
+**What:** sellers who sold a gap-up defend the three-candle gap above price; a rejection there plus a follow-up candle can break the lows. Guest method, kept out of Chinmay's setups.
+**Why it works:** shorts offside above defend their entry; no numbers were given.
+**Qualifies when:** a visible rejection at the gap and a follow-up that goes the trade's way.
+**Disqualified when:** price only breaks the previous candle's high (not a follow-up); the 15-min candle has not closed below the low; it may instead be a liquidity grab that traps sellers. He took no trade.
+**Trigger:** follow-up after rejection, or a 15-min close below the low.
+**Seen:** [▶ 26-Nov part 2](https://www.youtube.com/watch?v=zRh_MQ6Fty8&t=1440s)
