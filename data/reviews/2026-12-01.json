@@ -784,7 +784,80 @@
    "n": 6
   }
  ],
- "his_trades": [],
+ "his_trades": [
+  {
+   "time": "09:28",
+   "option": "25850 CE 01-Dec",
+   "setup": "consolidation-breakout-followup",
+   "outcome": "win",
+   "pts": "62.71",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "09:54",
+   "option": "25850 CE 01-Dec",
+   "setup": "base-reversal-aggressive-or-confirm",
+   "outcome": "win",
+   "pts": "23.4",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "10:21",
+   "option": "25850 CE 01-Dec",
+   "setup": "base-reversal-aggressive-or-confirm",
+   "outcome": "loss",
+   "pts": "-13.37",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "11:26",
+   "option": "26100 PE 01-Dec",
+   "setup": "trend-re-entry",
+   "outcome": "win",
+   "pts": "22.02",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "11:58",
+   "option": "25700 CE 01-Dec",
+   "setup": "consolidation-breakout-followup",
+   "outcome": "win",
+   "pts": "111.38",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "12:55",
+   "option": "25700 CE 01-Dec",
+   "setup": "pullback-first-green-candle",
+   "outcome": "loss",
+   "pts": "-7.14",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "12:55",
+   "option": "25900 CE 01-Dec",
+   "setup": "jodi-long-straddle",
+   "outcome": "loss",
+   "pts": "-10",
+   "host": "chinmay",
+   "side": "PE"
+  },
+  {
+   "time": "12:55",
+   "option": "25850 PE 01-Dec",
+   "setup": "jodi-long-straddle",
+   "outcome": "loss",
+   "pts": "-8",
+   "host": "chinmay",
+   "side": "PE"
+  }
+ ],
  "signals": [
   {
    "code": "S",
