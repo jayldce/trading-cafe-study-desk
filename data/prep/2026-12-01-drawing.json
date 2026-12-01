@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-01",
+ "instrument": "nifty",
+ "symbol": "NSE-1:NIFTY 50",
+ "name": "Nifty",
+ "ref": 25971.55078125,
+ "open": null,
+ "last_session": "2026-11-30",
+ "pdh": 25986.5,
+ "pdl": 25730.30078125,
+ "pdc": 25971.55078125,
+ "trends": {
+  "D": "up",
+  "1H": "range",
+  "15m": "up"
+ },
+ "lines": [
+  {
+   "p": 25344.3,
+   "text": "\u200bPrev week low 25,344.30",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25730.3,
+   "text": "\u200bPDL 25,730.30 (Mon low)",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25800.0,
+   "text": "\u200b25,800 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25971.55,
+   "text": "\u200bPDC 25,971.55 (Mon close)",
+   "color": "#2962ff",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25986.5,
+   "text": "\u200bPDH 25,986.50 (Mon high)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25991.95,
+   "text": "\u200bPrev week high 25,991.95",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "center"
+  },
+  {
+   "p": 26000.0,
+   "text": "\u200b26,000 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 26100.0,
+   "text": "\u200b26,100 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 26200.0,
+   "text": "\u200b26,200 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 26373.2,
+   "text": "\u200b2026 high 26,373.20 (5-Jan)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1796031000,
+   "t1": 1796032740,
+   "hi": 25971.55,
+   "lo": 25957.25,
+   "text": "\u200bS1 DEMAND: 15m FVG (Mon)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796021100,
+   "t1": 1796032740,
+   "hi": 25914.55,
+   "lo": 25900.0,
+   "text": "\u200bS2 DEMAND: 1H FVG + 15m FVG + 25,900 (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796017500,
+   "t1": 1796032740,
+   "hi": 25871.95,
+   "lo": 25859.4,
+   "text": "\u200bS3 DEMAND: 1H FVG + 15m FVG (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796010300,
+   "t1": 1796032740,
+   "hi": 25778.6,
+   "lo": 25607.2,
+   "text": "\u200bS4 DEMAND: 1H FVG + 25,700 (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796010300,
+   "t1": 1796032740,
+   "hi": 25751.05,
+   "lo": 25607.2,
+   "text": "\u200bS5 DEMAND: 15m FVG + 25,700 (Mon)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796010300,
+   "t1": 1796032740,
+   "hi": 25827.66,
+   "lo": 25784.1,
+   "text": "\u200bOTE 62-79% of Mon's leg (long side)",
+   "color": "#089981",
+   "alpha": 0.1
+  }
+ ],
+ "daily_source": "cached Dhan daily",
+ "layout": "Lemonn Layout - Nifty 50"
+}

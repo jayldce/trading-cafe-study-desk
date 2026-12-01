@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-01",
+ "instrument": "sensex",
+ "symbol": "BSE-6:BSE SENSEX",
+ "name": "Sensex",
+ "ref": 85021.0234375,
+ "open": null,
+ "last_session": "2026-11-30",
+ "pdh": 85074.90625,
+ "pdl": 83770.5703125,
+ "pdc": 85021.0234375,
+ "trends": {
+  "D": "up",
+  "1H": "up",
+  "15m": "up"
+ },
+ "lines": [
+  {
+   "p": 83770.57,
+   "text": "\u200bPDL 83,770.57 (Mon low)",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 84656.72,
+   "text": "\u200bPrev week high 84,656.72",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 85000.0,
+   "text": "\u200b85,000 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 85021.02,
+   "text": "\u200bPDC 85,021.02 (Mon close)",
+   "color": "#2962ff",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 85074.91,
+   "text": "\u200bPDH 85,074.91 (Mon high)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 85500.0,
+   "text": "\u200b85,500 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 85883.5,
+   "text": "\u200b2026 high 85,883.50 (5-Jan)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1796022900,
+   "t1": 1796032740,
+   "hi": 84520.83,
+   "lo": 84439.56,
+   "text": "\u200bS1 DEMAND: 15m FVG + 15m OB + 84,500 (Mon)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796017500,
+   "t1": 1796032740,
+   "hi": 84347.82,
+   "lo": 84240.91,
+   "text": "\u200bS2 DEMAND: 1H FVG + 15m FVG + OTE (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796010300,
+   "t1": 1796032740,
+   "hi": 83944.6,
+   "lo": 83360.01,
+   "text": "\u200bS3 DEMAND: 1H FVG + 83,500 (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  }
+ ],
+ "daily_source": "cached Dhan daily",
+ "layout": "Lemonn Layout - Nifty 50"
+}
