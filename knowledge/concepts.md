@@ -77,6 +77,7 @@ Add new concepts as streams are processed; add examples to existing ones rather 
 **Sweep into an option FVG, one candle of risk (22-Oct, Sensex expiry):** the 73100 CE dropped into a fair-value-gap zone it had left on the way up (~262–283), took the lows under it, and printed a good candle; he set the stop under that single candle (238.97) and entered above 279–280 on the follow-up, targeting the previous distribution zones (350, then ~452, then 562). It cleared 452 by 10:23. **Disqualified when** (same session, all named): the candle is still running ("chasing a running candle is meaningless"); big candles keep printing with no follow-up; the one-candle stop is 60–80 pts against ~60 of reward; or price only drifts slowly into the zone ("if it comes slowly, leave it") — he wants a pin bar that breaks the previous low and reverses, then the first green candle. [▶ 10:06](https://www.youtube.com/watch?v=AuH5dwLyyx8&t=3360s) · [▶ 10:13 recap](https://www.youtube.com/watch?v=AuH5dwLyyx8&t=3780s) · [▶ 10:48 slow-drift rule](https://www.youtube.com/watch?v=AuH5dwLyyx8&t=5880s)
 **Only a strong swing has stops worth sweeping (23-Oct):** at 14:34 he said the break of the 22450 CE's swing low did not count yet — that swing had been held by weak buyers, so there were no meaningful stops under it. He wanted price to reach the 160–170 zone where a 5-minute FVG and an order block sat, then a reversal candle, entry above 181 [▶ 14:34](https://www.youtube.com/watch?v=XLVGnIzQs6U&t=19440s) · [▶ 14:42](https://www.youtube.com/watch?v=XLVGnIzQs6U&t=19920s). The CE reached ~198.55 with no stated exit.
 **Disqualified: no strength at the turn (29-Oct).** The put took the liquidity under the day low with a tiny stop on offer, and he declined: without a forceful candle away from the low "it will keep hitting again and again". He wanted a pin bar first, and named one on the put at 11:49 [▶ 11:48](https://www.youtube.com/watch?v=mLu3xXwwUCQ&t=9960s). A small stop is what the sweep offers; strength is what qualifies it.
+**Disqualified: sideways after the sweep (3-Dec).** Price must leave at once; if it stalls, skip it (said on an Ethereum chart) [▶ 14:20](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=18600s).
 
 ### Fair value gap (FVG) on the option chart
 **What:** a zone price moved through too fast (an imbalance), left behind by a quick push to a fresh high or low. Price often returns to it.
@@ -169,6 +170,7 @@ Take a defined risk, then shrink it step by step as price moves your way (trail,
 - **3-Nov, a break-even exit when the move doesn't come:** 30 + 42 = 72, stop 32, target 100–105, legs near equal because "don't buy if they differ much". An hour later it stood at 74 and he told everyone to leave at break-even. **Disqualified when** the market is dull with little time left: at 14:03 he said there was no point building one. [▶ 12:34](https://www.youtube.com/watch?v=9bp-8w-Hx9w&t=12480s) · [▶ 13:36](https://www.youtube.com/watch?v=9bp-8w-Hx9w&t=16200s) · [▶ 14:03](https://www.youtube.com/watch?v=9bp-8w-Hx9w&t=17820s)
 - **12-Nov, the squeeze that never broke (Sensex expiry, ~−100, said):** 82000 CE ~125 + 81800 PE ~145 ≈ 270 combined after a long contraction under 82,000; stop 100 combined (₹2,000 on 2 lots of 20), target 360. The squeeze held all afternoon and the stop hit around 14:15 — "first jodi SL in 2–3 months", "momentum missing today". **Disqualifier this adds:** a squeeze is necessary, not sufficient — on an expiry where premiums are already eroding on both sides and an absolute zone (82,000) keeps rejecting price, the contraction can simply continue to the close. [▶ 12:45](https://www.youtube.com/watch?v=wyUkgFVPJCk&t=13140s) · [▶ 14:15](https://www.youtube.com/watch?v=wyUkgFVPJCk&t=18420s)
 - **1-Dec, a pinned expiry afternoon (Nifty, −18 combined, his journal):** 25900 CE 45 + 25850 PE 27 = 72 at 12:55 after three tight 5-minute candles, combined stop 17–18, target 100. He named the conditions himself: a 70–80-point index move is needed, 1:00–1:30 pm is the ideal window, the legs should cost about the same, and jodi losses run larger than its gains. Nifty then sat on 25,900 for an hour and he closed both at ~14:02 (35 and 19). **Disqualifier this adds:** legs this unequal (45 vs 27) break his own equal-premium rule, and a strike the whole market is pinned to on expiry is where the move does not come. [▶ 12:55](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=13500s) · [▶ 14:44](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=20040s)
+**Disqualified when (3-Dec):** price sits inside a large range with no push (14:05), or it is past 15:00 on expiry, when decay is too fast [▶ 14:05](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=17700s) · [▶ 15:01](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=21060s). **Qualified that day:** equal legs (115 and 112) after a 1,000-point move.
 
 ### Order block
 The last opposite-coloured candle before a strong impulsive move. That's where the big orders were placed, so when price comes back to that zone it usually reacts, which gives a reversal entry with a small stop.
@@ -525,6 +527,7 @@ He likes ~₹300 Sensex premiums, but drops to a cheaper strike when the stop on
 
 ### Two ways to pick a target
 An earlier distribution zone on the option chart (where the last fall began), or a Fibonacci extension of the previous leg. He uses whichever is nearer and trails beyond it. [▶ 8-Oct](https://www.youtube.com/watch?v=kw5L_dY2HPo&t=8220s)
+**2-Dec restated it:** use a Fibonacci extension only where the option has never traded; elsewhere use old buying and selling zones [▶ 10:43](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=5760s).
 
 ### Same zone, two timeframes
 A 5-minute trader and a 1-minute trader can buy the same zone: the 5-minute version takes a ~60-point Sensex stop for ~100 of reward, the 1-minute version waits for a one-candle stop. Neither is wrong; the stop size, not the zone, decides the quantity. [▶ 8-Oct](https://www.youtube.com/watch?v=kw5L_dY2HPo&t=6180s)
@@ -881,6 +884,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** stop 45–90 pts (26-Nov 11:51 call 45–60, 12:54 put 90, 13:02 60; 25-Nov 60, 63, 75, 202), or reward under ~1:2, or the confirmation candle is so large it needs a 60-pt stop; then he waits for the pullback and a small candle.
 **Trigger:** none; it is a gate. He took exceptions and they lost (18-Nov 57-pt CE −40; 26-Nov 62-pt breakout ~−36).
 **Seen:** [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=3060s) · [▶ 26-Nov](https://www.youtube.com/watch?v=tttKzpfbIug&t=7740s) · [▶ 18-Nov](https://www.youtube.com/watch?v=pkfmjmFKvvw&t=16320s)
+**2-Dec examples he skipped:** 70 of risk for about the same reward, 66 for 92, 60 to the day low, 30 for 38. The skipped put then ran from about 457 to 502 [▶ 10:00](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=3180s) · [▶ 10:54](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=6420s).
 
 ### Early-morning running-candle entry (first 10–15 minutes only)
 **What:** at 09:20–09:30 he enters just above a named level or the last closed candle without waiting for the close, in reduced size, then trails fast.
@@ -945,3 +949,43 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** no strong red close yet (wait), or the entry is mid-move with a large stop.
 **Trigger:** the strong close down, then a pullback entry on the put; no OI numbers were quoted. Documented after the move; it does not forecast one.
 **Seen:** [▶ 10:09](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=3540s) · [▶ 10:20](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=4200s)
+
+### Two resistance zones stacked above a gap-up
+**What:** price opens inside two resistance zones at once, so he looks for puts and asks extra proof for calls.
+**Why it works:** sellers from the day before are back at their selling price, and buyers of the gap-up have little room before the next zone.
+**Qualifies when:** on 3-Dec Sensex opened into the gap-up zone and the place where the previous day's fall began (about 84,100).
+**Disqualified when:** for a call, anything short of double confirmation: price clearing both zones. He also refused a second put at 09:31 because price was "in mid-air" between zones.
+**Trigger:** the put breaking its 3–4 candle base, above 346 on the 84300 PE.
+**Seen:** [▶ 09:24](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=840s) · [▶ 09:31](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=1260s) · [▶ 10:03](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=3180s)
+
+### No pullback came: take the continuation, or leave it
+**What:** he waits for the option to come back to a marked zone. If a large engulfing candle leaves without it, he may take the next break and trail fast.
+**Why it works:** a one-sided move gives latecomers no second chance, so they join higher.
+**Qualifies when:** an engulfing candle out of small candles, open space to the next zone, and a close stop (480.38 against 466.88 on 3-Dec).
+**Disqualified when:** price is in the middle of nowhere; the stop is too big for the target; or the move is already old. The 10:33 chase at 424.69 lost 14.
+**Trigger:** the break of the small pause after the engulfing candle; stop under that pause.
+**Seen:** [▶ 09:31](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=1260s) · [▶ 09:33](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=1380s) · [▶ 09:41](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=1860s) · [▶ 10:33](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=4980s)
+
+### A tight base at the day low is bait
+**What:** buyers gather just above the day low, and their stops sit just below it. He lets those stops go first.
+**Why it works:** once the stops are taken, selling can run out and price can turn quickly.
+**Qualifies when:** a tight base on the low, then a break, then a green candle back up with a small stop.
+**Disqualified when:** price simply keeps falling after the low breaks: at 10:30 he said to leave it if it only goes down. Also when the reward only equals the risk (10:41).
+**Trigger:** the first green candle after the low is taken. It documents a turn; it does not forecast one.
+**Seen:** [▶ 10:21](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=4260s) · [▶ 10:30](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=4800s) · [▶ 10:41](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=5460s)
+
+### Who is trapped: put sellers at 83,000 (expiry)
+**What:** on a Sensex expiry he said put sellers at the round strike would run for cover if it broke.
+**Why it works:** they are short puts that gain as price falls, so they must buy them back.
+**Qualifies when:** price making new lows toward a round strike, as at 12:47 on 3-Dec.
+**Disqualified when:** he named none. He quoted no OI numbers. The index low was 83,001.21, so 83,000 never broke in the bars and the idea was never tested.
+**Trigger:** a break and hold below 83,000 (did not come).
+**Seen:** [▶ 12:47](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=13020s)
+
+### Tight range, first breakout is bait
+**What:** the longer and tighter the range, the more he distrusts the first break.
+**Why it works:** breakout buyers crowd the edge, and nobody on the other side has been forced out yet.
+**Qualifies when:** one large candle out of the range, then the next candle follows, with a stop of about 20–30 points.
+**Disqualified when:** no large candle; identical small candles for 30 minutes; the call's premium does not rise with the index; or risk of 66 for a reward of 92 (2-Dec, 09:54).
+**Trigger:** a follow-up candle past the big one's high, or a green candle on the pullback (415 on the 83600 PE; it never came).
+**Seen:** [▶ 09:53](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=2760s) · [▶ 09:54](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=2820s) · [▶ 10:36](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=5340s)
