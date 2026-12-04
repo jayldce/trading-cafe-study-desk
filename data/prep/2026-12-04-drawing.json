@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-04",
+ "instrument": "nifty",
+ "symbol": "NSE-1:NIFTY 50",
+ "name": "Nifty",
+ "ref": 25648.5,
+ "open": null,
+ "last_session": "2026-12-03",
+ "pdh": 25820.0,
+ "pdl": 25480.75,
+ "pdc": 25648.5,
+ "trends": {
+  "D": "up",
+  "1H": "down",
+  "15m": "up"
+ },
+ "lines": [
+  {
+   "p": 25054.4,
+   "text": "\u200bD swing low 25,054.40 (13-Nov)",
+   "color": "#089981",
+   "w": 1,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25104.8,
+   "text": "\u200bD swing low 25,104.80 (19-Nov)",
+   "color": "#089981",
+   "w": 1,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25343.85,
+   "text": "\u200bPrev week low 25,343.85",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25400.0,
+   "text": "\u200b25,400 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25480.75,
+   "text": "\u200bPDL 25,480.75 (Thu low)",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25500.0,
+   "text": "\u200b25,500 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25600.0,
+   "text": "\u200b25,600 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 25648.5,
+   "text": "\u200bPDC 25,648.50 (Thu close)",
+   "color": "#2962ff",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25700.0,
+   "text": "\u200b25,700 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25800.0,
+   "text": "\u200b25,800 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25820.0,
+   "text": "\u200bPDH 25,820.00 (Thu high)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 25992.6,
+   "text": "\u200bPrev week high 25,992.60",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 26150.55,
+   "text": "\u200bD swing high 26,150.55 (30-Nov)",
+   "color": "#f23645",
+   "w": 1,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1796271300,
+   "t1": 1796291940,
+   "hi": 25676.65,
+   "lo": 25657.35,
+   "text": "\u200bR1 SUPPLY: 15m FVG (Thu)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796270400,
+   "t1": 1796291940,
+   "hi": 25723.1,
+   "lo": 25706.4,
+   "text": "\u200bR2 SUPPLY: 15m FVG + OTE (Thu)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796118300,
+   "t1": 1796291940,
+   "hi": 25893.25,
+   "lo": 25820.0,
+   "text": "\u200bR3 SUPPLY: 1H FVG (Tue/Wed)",
+   "color": "#f23645",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796118300,
+   "t1": 1796291940,
+   "hi": 25946.25,
+   "lo": 25820.0,
+   "text": "\u200bR4 SUPPLY: 15m FVG + 25,900 (Tue)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796183100,
+   "t1": 1796291940,
+   "hi": 25893.25,
+   "lo": 25820.0,
+   "text": "\u200bR5 SUPPLY: 15m FVG (Wed)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796290200,
+   "t1": 1796291940,
+   "hi": 25613.65,
+   "lo": 25606.3,
+   "text": "\u200bS1 DEMAND: 15m FVG (Thu)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796283000,
+   "t1": 1796291940,
+   "hi": 25540.0,
+   "lo": 25518.65,
+   "text": "\u200bS2 DEMAND: 15m FVG (Thu)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1795427100,
+   "t1": 1796291940,
+   "hi": 25480.75,
+   "lo": 25466.1,
+   "text": "\u200bS3 DEMAND: 1H FVG (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1795067100,
+   "t1": 1796291940,
+   "hi": 25340.1,
+   "lo": 25325.75,
+   "text": "\u200bS4 DEMAND: 1H FVG (Thu)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796274900,
+   "t1": 1796291940,
+   "hi": 25564.15,
+   "lo": 25563.5,
+   "text": "\u200bSSL 15m equal lows (Thu)",
+   "color": "#ff9800",
+   "alpha": 0.35
+  },
+  {
+   "t0": 1796197500,
+   "t1": 1796291940,
+   "hi": 25657.35,
+   "lo": 25656.3,
+   "text": "\u200bBSL 15m equal highs (Wed)",
+   "color": "#ff9800",
+   "alpha": 0.35
+  },
+  {
+   "t0": 1796183100,
+   "t1": 1796291940,
+   "hi": 25864.35,
+   "lo": 25820.0,
+   "text": "\u200bD bear FVG (2-Dec, unfilled part)",
+   "color": "#f23645",
+   "alpha": 0.08
+  }
+ ],
+ "daily_source": "Dhan daily",
+ "layout": "Lemonn Layout - Nifty 50"
+}

@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-04",
+ "instrument": "sensex",
+ "symbol": "BSE-6:BSE SENSEX",
+ "name": "Sensex",
+ "ref": 83367.37,
+ "open": null,
+ "last_session": "2026-12-03",
+ "pdh": 84176.95,
+ "pdl": 83001.21,
+ "pdc": 83367.37,
+ "trends": {
+  "D": "up",
+  "1H": "down",
+  "15m": "range"
+ },
+ "lines": [
+  {
+   "p": 81288.75,
+   "text": "\u200bD swing low 81,288.75 (13-Nov)",
+   "color": "#089981",
+   "w": 1,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 81698.63,
+   "text": "\u200bD swing low 81,698.63 (19-Nov)",
+   "color": "#089981",
+   "w": 1,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 82395.88,
+   "text": "\u200bPrev week low 82,395.88",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 82500.0,
+   "text": "\u200b82,500 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 83001.21,
+   "text": "\u200bPDL 83,001.21 (Thu low)",
+   "color": "#089981",
+   "w": 2,
+   "style": 0,
+   "valign": "top",
+   "halign": "left"
+  },
+  {
+   "p": 83367.37,
+   "text": "\u200bPDC 83,367.37 (Thu close)",
+   "color": "#2962ff",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 83500.0,
+   "text": "\u200b83,500 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 84000.0,
+   "text": "\u200b84,000 round",
+   "color": "#9598a1",
+   "w": 1,
+   "style": 2,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 84176.95,
+   "text": "\u200bPDH 84,176.95 (Thu high)",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 84662.96,
+   "text": "\u200bPrev week high 84,662.96",
+   "color": "#f23645",
+   "w": 2,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  },
+  {
+   "p": 85021.02,
+   "text": "\u200bD swing high 85,021.02 (30-Nov)",
+   "color": "#f23645",
+   "w": 1,
+   "style": 0,
+   "valign": "bottom",
+   "halign": "left"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1796271300,
+   "t1": 1796291940,
+   "hi": 83693.35,
+   "lo": 83595.84,
+   "text": "\u200bR1 SUPPLY: 15m FVG (Thu)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796270400,
+   "t1": 1796291940,
+   "hi": 83870.05,
+   "lo": 83785.94,
+   "text": "\u200bR2 SUPPLY: 15m FVG + OTE (Thu)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796118300,
+   "t1": 1796291940,
+   "hi": 84351.95,
+   "lo": 84176.95,
+   "text": "\u200bR3 SUPPLY: 1H FVG (Tue)",
+   "color": "#f23645",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796118300,
+   "t1": 1796291940,
+   "hi": 84561.77,
+   "lo": 84176.95,
+   "text": "\u200bR4 SUPPLY: 15m FVG + 84,500 (Tue)",
+   "color": "#f23645",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1796283000,
+   "t1": 1796291940,
+   "hi": 83177.01,
+   "lo": 83118.38,
+   "text": "\u200bS1 DEMAND: 15m FVG (Thu)",
+   "color": "#089981",
+   "alpha": 0.18
+  },
+  {
+   "t0": 1795427100,
+   "t1": 1796291940,
+   "hi": 83001.21,
+   "lo": 82796.26,
+   "text": "\u200bS2 DEMAND: 1H FVG + 83,000 (Mon)",
+   "color": "#089981",
+   "alpha": 0.25
+  },
+  {
+   "t0": 1796188500,
+   "t1": 1796291940,
+   "hi": 83256.99,
+   "lo": 83246.14,
+   "text": "\u200bSSL 15m equal lows (Wed)",
+   "color": "#ff9800",
+   "alpha": 0.35
+  },
+  {
+   "t0": 1796202000,
+   "t1": 1796291940,
+   "hi": 83603.24,
+   "lo": 83590.92,
+   "text": "\u200bBSL 15m equal highs (Wed)",
+   "color": "#ff9800",
+   "alpha": 0.35
+  }
+ ],
+ "daily_source": "Dhan daily",
+ "layout": "Lemonn Layout - Nifty 50"
+}
