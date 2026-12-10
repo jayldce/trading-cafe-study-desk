@@ -130,6 +130,7 @@ Option sellers cluster at round strikes (23,300). When spot pushes through and h
 **21-Oct example (Sensex, the put side, and a gap):** as the +485 gap-up faded toward 74,000 he named the **put writers** there — bullish, and offside if price falls through — as the party that would panic and make the put "burst"; the alternative he gave in the same breath is that fresh put sellers arrive to defend the strike, in which case it is only a bounce. He waited for the panic candle and a pin bar, not the level [▶ 10:16](https://www.youtube.com/watch?v=TDWbe0WQjgo&t=3960s). At 11:35, with the gap almost filled, he named the second trapped group: yesterday's buyers and the gap buyers, with **710 (Monday's low, 73,708.54) "the last hope"** — below it "all the taps open" [▶ 11:35](https://www.youtube.com/watch?v=TDWbe0WQjgo&t=8700s) · [▶ 11:37](https://www.youtube.com/watch?v=TDWbe0WQjgo&t=8820s). Sensex swept that low by 4.2 at 11:52 and the 73600 PE "above 308" followed at 12:00 (+113.87).
 **Seen:** [▶ put writers panicking through 24,500](https://www.youtube.com/watch?v=zmnPW3HauhM&t=10800s) · [▶ 23,800 "make-or-break", writers would panic on a clean break](https://www.youtube.com/watch?v=JhSkNorpW6w&t=3120s) · [▶ double-top traps more buyers](https://www.youtube.com/watch?v=jCedaeF9RWg&t=4380s)
 **29-Oct (Sensex expiry), 74,000:** at 12:23 he named 74,000 as the call writers' level and 73,500 as where put OI was building, and said writers at 74,000 would have to cover only once Sensex held above it [▶ 12:23](https://www.youtube.com/watch?v=mLu3xXwwUCQ&t=12060s) · [▶ 14:00](https://www.youtube.com/watch?v=mLu3xXwwUCQ&t=17820s). In the bars, Sensex swept 74,000 by 7.7 at 14:04 and fell back; the 14:25 candle (112.5 points, 4.7×) then took it for good, to a 74,166.16 high and a 74,151.04 close. As everywhere in this concept, that documents where the fuel was after the move; it did not say when the break would come.
+- **8-Dec (Nifty expiry), 26,000 call writers:** price closed above the day-open zone 25,960–25,970 and then 26,000, with Monday's tight range as support near 25,820; he expected 26,000 to be a struggle first, then a strong move once writers left. The 25800 CE paid +45.05 and +85.43 on his sheet. In the afternoon the same strike became the pin: put writers at 26,000 were the side he expected to panic on a break, and the break never came (26150 PE −11.4). [▶ 8-Dec 09:35](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=1380s) · [▶ 8-Dec 14:03](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=17460s)
 
 ### Implied volatility (IV) regimes
 - 12–13 is normal, 15–16 is costly, 27+ (like 11-Sep) is abnormal: premiums are very expensive and swings are violent.
@@ -174,6 +175,7 @@ Take a defined risk, then shrink it step by step as price moves your way (trail,
 - **12-Nov, the squeeze that never broke (Sensex expiry, ~−100, said):** 82000 CE ~125 + 81800 PE ~145 ≈ 270 combined after a long contraction under 82,000; stop 100 combined (₹2,000 on 2 lots of 20), target 360. The squeeze held all afternoon and the stop hit around 14:15 — "first jodi SL in 2–3 months", "momentum missing today". **Disqualifier this adds:** a squeeze is necessary, not sufficient — on an expiry where premiums are already eroding on both sides and an absolute zone (82,000) keeps rejecting price, the contraction can simply continue to the close. [▶ 12:45](https://www.youtube.com/watch?v=wyUkgFVPJCk&t=13140s) · [▶ 14:15](https://www.youtube.com/watch?v=wyUkgFVPJCk&t=18420s)
 - **1-Dec, a pinned expiry afternoon (Nifty, −18 combined, his journal):** 25900 CE 45 + 25850 PE 27 = 72 at 12:55 after three tight 5-minute candles, combined stop 17–18, target 100. He named the conditions himself: a 70–80-point index move is needed, 1:00–1:30 pm is the ideal window, the legs should cost about the same, and jodi losses run larger than its gains. Nifty then sat on 25,900 for an hour and he closed both at ~14:02 (35 and 19). **Disqualifier this adds:** legs this unequal (45 vs 27) break his own equal-premium rule, and a strike the whole market is pinned to on expiry is where the move does not come. [▶ 12:55](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=13500s) · [▶ 14:44](https://www.youtube.com/watch?v=FxuFlzUj5lc&t=20040s)
 **Disqualified when (3-Dec):** price sits inside a large range with no push (14:05), or it is past 15:00 on expiry, when decay is too fast [▶ 14:05](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=17700s) · [▶ 15:01](https://www.youtube.com/watch?v=E0Bv0HM3gSU&t=21060s). **Qualified that day:** equal legs (115 and 112) after a 1,000-point move.
+- **7–10 Dec:** 8-Dec, 35 + 35 (SL 30, target 110–120) in Nifty's 26,000 pin, net −15 on his sheet, "a flop" [▶ 8-Dec 12:34](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=12120s); 10-Dec, 84200 CE + PE at 110 each, combined stop 100 (about ₹2,000 a lot), built at the end of a volatile fall and closed at ~247–250 combined (~+28) [▶ 10-Dec 13:08](https://www.youtube.com/watch?v=NKGeanbrMqw&t=13740s). **Disqualified when** (stated these four days): a sideways day, "not even on expiry" (7-Dec [▶ 7-Dec](https://www.youtube.com/watch?v=QObAp5WdRjA&t=18060s)); any non-expiry day (9-Dec [▶ 9-Dec](https://www.youtube.com/watch?v=RgxFga1pLR4&t=11700s)); prices not equal; after ~14:30; a pair flat after ~30 minutes is cut at cost. Exit when the combined profit is 20–30% of what was deployed.
 
 ### Order block
 The last opposite-coloured candle before a strong impulsive move. That's where the big orders were placed, so when price comes back to that zone it usually reacts, which gives a reversal entry with a small stop.
@@ -265,6 +267,7 @@ Some days price coils in a tight range for hours. He stops forcing trades and me
 ### "Tappa": his word for a bounce
 "Tappa" (टप्पा) is a bounce off a level, like a ball hitting the ground. The first tappa bounces best and each later one is weaker, the same idea as "Bounce strength" above, in his everyday language.
 **Watch:** [▶ 28-Jul](https://www.youtube.com/watch?v=nlcPnRhXJDs&t=10560s)
+**9–10 Dec, the same idea in numbers:** 10-Dec's 84600 PE order block paid on its first tap (~+105) and its second (~+110, on a 15-point stop), then he said a zone knocked again and again weakens and he would not take a third [▶ 10-Dec 14:49](https://www.youtube.com/watch?v=NKGeanbrMqw&t=19800s); on 9-Dec he gave the ball-bounce picture and avoided the third bounce [▶ 9-Dec 12:16](https://www.youtube.com/watch?v=RgxFga1pLR4&t=11220s).
 
 ### Short strangle with a hedge trigger (a seller's idea)
 Sell next month's ATM call and put, then hedge whichever side starts losing first, or add the hedge once the position is ~20% in profit so you can sit through the rest of the decay. It's a lower-effort seller structure he mentioned in passing, distinct from the calendar spread he taught on 6-Aug. He doesn't trade it on stream.
@@ -425,6 +428,7 @@ A reversal always shows a small stop, which is why it feels safe. The real quest
 6-Nov is the trend-day version: viewers kept asking for puts "because it has fallen so much" (the option, not the index); he refused all day — "put is not part of my setup right now", a falling knife whose premium had gone from ~400 to ~90 — because a reversal needs accumulation first, not one red candle. The one put he did take (a follow-up at 11:19) was stopped. [▶ 10:49](https://www.youtube.com/watch?v=1zd7Hk4lSqY&t=4740s) · [▶ 14:54](https://www.youtube.com/watch?v=1zd7Hk4lSqY&t=19440s)
 **Watch:** [▶ 18-Sep 10:33](https://www.youtube.com/watch?v=EPh5qxWEUhU&t=5160s) · [▶ 18-Sep 11:08](https://www.youtube.com/watch?v=EPh5qxWEUhU&t=7260s)
 **30-Nov, a pattern, not a lone pin bar:** against a strong run he wants a W, a rounding bottom or a cup-and-handle, with the neckline break as the trigger — a lone pin bar in a trend is "walking in front of a truck". He pointed at a W with 115 as the level and 137 as the target; chasing every small pin bar costs two or three stops. His one counter-trend put that day (26000 PE above 117, stop 108) lost −6.44. [▶ 12:22](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=11160s) · [▶ 13:11](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=14100s)
+**7–10 Dec refusals in numbers:** 7-Dec, a 34-point-stop put breakout skipped ("I avoid these") on a day whose stops were 5–15 [▶ 7-Dec 12:19](https://www.youtube.com/watch?v=QObAp5WdRjA&t=11520s); 8-Dec, a 25-point-stop call breakout [▶ 8-Dec 13:00](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=13680s); 9-Dec, calls whose stop had to sit at a base 20–55 points below entry, about 1:1 [▶ 9-Dec 09:57](https://www.youtube.com/watch?v=RgxFga1pLR4&t=2880s); 10-Dec, 37–50, 75–80 and 78-point Sensex stops and a 29-point risk for 42 (1:1.5) [▶ 10-Dec 10:40](https://www.youtube.com/watch?v=NKGeanbrMqw&t=4860s). The ceiling he named on Sensex: about ₹35 of risk.
 
 ### Stop size comes from structure, not a % of premium
 **What:** the stop goes where the price action is proven wrong, and he works out that stop *before* entering — if it is too large, he waits for the structure to give a nearer one instead of widening or skipping the rule.
@@ -437,6 +441,7 @@ A reversal always shows a small stop, which is why it feels safe. The real quest
 **The gate in numbers (27-Oct, Nifty expiry):** he rejected every setup whose stop was 17–24 points for 19–30 of reward ("that is not even 1:2") and wanted 8–10-point risks for 15–20 of reward; all ten of the day's plotted wins had stops of 6–17 points, and the one loss had 11 [▶ 10:17](https://www.youtube.com/watch?v=az8Ezg6JWks&t=4380s). **On Sensex (28-Oct):** a 60-point naked stop "ruins the whole day" — he refused puts needing 57–60 at 10:17 and 10:22, and where a 30–40-point stop was unavoidable he cut quantity instead ("12 points on a lot is ₹240") [▶ 10:17](https://www.youtube.com/watch?v=Wjb4_5XDOC8&t=4140s) · [▶ 11:25](https://www.youtube.com/watch?v=Wjb4_5XDOC8&t=8280s).
 **A premium cap after all (29-Oct, Sensex):** he gave a number — a ₹300 option should not carry more than a 25–35-point stop, and a stop above about 10% of the premium "makes no sense" [▶ 09:56](https://www.youtube.com/watch?v=mLu3xXwwUCQ&t=3240s). That sits beside the structure rule rather than replacing it: structure says where the stop goes, the cap says whether that stop is tradeable. His own journal does not keep to the 10% figure: the five directional wins that day had stops of 5.5%, 9.7%, 11.9%, 13.5% and 18.1% of entry — three of five above it, while every one stayed at or under 37 points, close to his point cap.
 **The gate again (2-Nov, Nifty):** all seven trades had stops of 9.5–17 points. He passed on five setups: 18–22 points on the put at the 160 zone ("I skipped this one for the big SL"), a 40-point zone on the 5-minute, a 20-point stop against a 20-point target, and at 10:19 a break where the stop was still 137. Not all were clean rejections of reward: the 182 CE at 11:59 was 1:2.5 and he passed for lack of conviction. [▶ 14:28](https://www.youtube.com/watch?v=-PUOjmEdvHQ&t=19320s) · [▶ 12:15](https://www.youtube.com/watch?v=-PUOjmEdvHQ&t=11340s) · [▶ 14:44](https://www.youtube.com/watch?v=-PUOjmEdvHQ&t=20280s) · [▶ 10:19](https://www.youtube.com/watch?v=-PUOjmEdvHQ&t=4380s) · [▶ 11:59](https://www.youtube.com/watch?v=-PUOjmEdvHQ&t=10380s)
+**Risk first, then the strike (8–9 Dec):** pick the rupee risk per lot first, then enter only where the structural stop fits it: 10–12 points on a ₹100 option, 10–15 on a ₹150 one, about 10% of the premium, 2–3% of the account, 3–5 lots at most. A larger stop (23 points on 8-Dec's 26300 PE) only for a continuation with a 77-point target and fast trailing. [▶ 8-Dec 12:56](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=13440s) · [▶ 9-Dec 11:33](https://www.youtube.com/watch?v=RgxFga1pLR4&t=8640s)
 
 ### Market phases (why sellers, buyers and jodis take turns)
 His history lesson: dead markets (2017–18) favoured option sellers who sold straddles and slept; momentum and high VIX (2020) favoured buyers and jodis; the last one to one-and-a-half months favoured expiry-day jodis until Thursday's premium melt-down. Pick the structure for the current phase instead of loyalty to one style.
@@ -1009,3 +1014,59 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** price only drifts back without a big reversal candle, or the stop would be 20+ points.
 **Trigger:** the follow-up candle above the range high after the green candle.
 **Seen:** [▶ 02:23](https://www.youtube.com/watch?v=VmERzi-6eLg&t=8580s) · [▶ 02:24](https://www.youtube.com/watch?v=VmERzi-6eLg&t=8640s)
+
+### Opening range unbroken: everything is an internal setup (7-Dec)
+**What:** while the first 5-minute range of the day is unbroken, every trade lives inside it, with small stops and small targets.
+**Why it works:** nobody is trapped and no zone has broken, so nobody is forced to chase; moves die after 10–15 points and the premium decays. He said momentum comes only from a complete trap or a broken zone.
+**Qualifies when:** price is still inside the first 5-minute high and low (he checked at 10:31 and 11:55); the stop is 4–13 points; the target is the next supply or demand zone inside the range; 15 points counts as a good result.
+**Disqualified when:** the stop needs more than ~5–7 points on a flat day, or the entry chases a running candle (the 34-point-stop put breakout at 12:19).
+**Trigger:** a green candle at a tagged zone, or a close above the pin bar or W high after a pullback.
+**Seen:** [▶ 7-Dec 10:46](https://www.youtube.com/watch?v=QObAp5WdRjA&t=5940s) · [▶ 7-Dec 11:55](https://www.youtube.com/watch?v=QObAp5WdRjA&t=10080s) · [▶ 7-Dec 14:21](https://www.youtube.com/watch?v=QObAp5WdRjA&t=18840s)
+
+### Super squeeze: candles inside candles (7-Dec)
+**What:** three or more nested inside candles on the 1-minute option chart, a contraction before an expansion.
+**Why it works:** stops and breakout orders pile up on both sides of the coil, so whichever side breaks first is pushed by the other side's exits.
+**Qualifies when:** at least three nested candles while price tests one hurdle repeatedly (133 on 7-Dec).
+**Disqualified when:** the stop after the breakout candle would be 15–19 points, or price is already at a supply zone (the call at 150). He did not take the 11:01 breakout.
+**Trigger:** a close above the hurdle, then a pullback entry near it.
+**Seen:** [▶ 7-Dec 10:56](https://www.youtube.com/watch?v=QObAp5WdRjA&t=6540s) · [▶ 7-Dec 11:01](https://www.youtube.com/watch?v=QObAp5WdRjA&t=6840s)
+
+### Early entry costs the stop: wait for the pin bar at the zone (9-Dec)
+**What:** when the pin bar he wants at an order block has not printed and price is running, entering higher usually gets stopped just before the real pin bar forms.
+**Why it works:** the market leaves the zone, then returns to it and takes the late entries' stops at the zone; that sweep is the panic candle he was waiting for.
+**Qualifies when:** a marked order block (the 84800 PE around 400 on 9-Dec) and one small reversal candle in it, risk 9–30 points against 40+ of reward.
+**Disqualified when:** price closes below the zone (381 on the put, 183 on the call), or the candle is not strong enough ("green is not strong, let it come down").
+**Trigger:** price takes the high of the pin or green candle (above 410/412 on the put).
+**Seen:** [▶ 9-Dec 11:45](https://www.youtube.com/watch?v=RgxFga1pLR4&t=9360s) · [▶ 9-Dec 11:51](https://www.youtube.com/watch?v=RgxFga1pLR4&t=9720s) · [▶ 9-Dec 12:06](https://www.youtube.com/watch?v=RgxFga1pLR4&t=10620s). Both of 9-Dec's entries taken above the zone before the candle (−27.42, ~−34) lost; the two taken after confirmation (+66.22, +171.86) paid.
+
+### Same-base re-entry on the second tap (10-Dec)
+**What:** after a winner off a base, wait for price to come back to the same base and buy its first reversal candle again.
+**Why it works:** the stops still sit there and the zone low is still the invalidation, so the risk shrinks again; he said the hour of waiting was the reward.
+**Qualifies when:** the first move away was fast; price returns to the same base (~235 on the 84600 PE); a small risk (15 points on the second tap, 30 on the first).
+**Disqualified when:** price closes under the zone low (206 on the second tap), or the zone has been knocked repeatedly (see Tappa).
+**Trigger:** the high of the first green reversal candle.
+**Seen:** [▶ 10-Dec 12:09](https://www.youtube.com/watch?v=NKGeanbrMqw&t=10200s) · [▶ 10-Dec 12:20](https://www.youtube.com/watch?v=NKGeanbrMqw&t=10860s). Both taps reached T1 on frames (359.60, 418.65).
+
+### Panic zone (10-Dec)
+**What:** the price area where most traders' stops sit; the move away from it is the entry.
+**Why it works:** buyers in a call consolidation or a big breakout candle exit when price takes their stops, and those exits become the opposite move; large players rest orders there.
+**Qualifies when:** a call consolidation, a breakout candle whose base holds many stops, or a swept day low with rejection (288 on a put, the ~235 area on a call that day).
+**Disqualified when:** the risk to the zone is large and the stops actually sit below a lower zone — a 32-point risk for 1:3 at 11:02 was refused because "this is not a panic zone".
+**Trigger:** the first reversal candle at the zone, entry on its high.
+**Seen:** [▶ 10-Dec 11:02](https://www.youtube.com/watch?v=NKGeanbrMqw&t=6180s) · [▶ 10-Dec 12:11](https://www.youtube.com/watch?v=NKGeanbrMqw&t=10320s) · [▶ 10-Dec 12:26](https://www.youtube.com/watch?v=NKGeanbrMqw&t=11220s)
+
+### Who is trapped: call buyers in a tight call consolidation (9–10 Dec)
+**What:** a put reversal runs fastest when the call buyers sitting in the call's consolidation are forced out.
+**Why it works:** when the call's consolidation breaks, its buyers hit their stops and sell; that selling is the put's fuel ("panic will come when these buyers leave the system").
+**Qualifies when:** a tight call consolidation (~288–297 on the 84500 CE on 10-Dec, the "immediate base" on 9-Dec) with late buyers at its high, the put at its own order block, and a call close under the consolidation.
+**Disqualified when:** the call keeps closing above its consolidation; then the put is ignored.
+**Trigger:** the put's reversal candle at its order block.
+**Seen:** [▶ 10-Dec 10:13](https://www.youtube.com/watch?v=NKGeanbrMqw&t=3240s) · [▶ 10-Dec 10:18](https://www.youtube.com/watch?v=NKGeanbrMqw&t=3540s) · [▶ 9-Dec 10:04](https://www.youtube.com/watch?v=RgxFga1pLR4&t=3300s) · [▶ 9-Dec 10:26](https://www.youtube.com/watch?v=RgxFga1pLR4&t=4620s)
+
+### OI and PCR do not time a scalp (7-Dec)
+**What:** he uses OI, PCR and volume as a sentiment read only, never as an entry.
+**Why it works (his reason):** OI counts open positions, not who was the aggressor, and volume only counts transactions, so neither says which side is pressing. Pure price action has the higher success for 1-minute entries.
+**Qualifies when:** not applicable; it is a stand-aside rule.
+**Disqualified when:** always, for 1-minute scalps.
+**Trigger:** none.
+**Seen:** [▶ 7-Dec 09:33](https://www.youtube.com/watch?v=QObAp5WdRjA&t=1560s) · [▶ 7-Dec 10:58](https://www.youtube.com/watch?v=QObAp5WdRjA&t=6660s). This matches the knowledge base's own finding that PCR, IV skew and wall distance did not predict the next 30 minutes.

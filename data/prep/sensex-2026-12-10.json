@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-10",
+ "sessions": [
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09"
+ ],
+ "close": 84512.45,
+ "last_session": "2026-12-09",
+ "week_high": 85230.97,
+ "week_low": 82962.25,
+ "closes": {
+  "2026-12-03": 83367.37,
+  "2026-12-04": 83796.94,
+  "2026-12-07": 84264.89,
+  "2026-12-08": 84521.13,
+  "2026-12-09": 84512.45
+ },
+ "nifty_expiry": "2026-12-15",
+ "sensex_expiry": "2026-12-10",
+ "zones": [
+  {
+   "kind": "old_high",
+   "lo": 85230.97,
+   "hi": 85230.97,
+   "text": "Tue 08 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 718.5
+  },
+  {
+   "kind": "range_high",
+   "lo": 85230.97,
+   "hi": 85230.97,
+   "text": "5-session high",
+   "weight": 2,
+   "side": "above",
+   "distance": 718.5
+  },
+  {
+   "kind": "prev_high",
+   "lo": 84925.69,
+   "hi": 84925.69,
+   "text": "previous-day high (Wed 09 Dec)",
+   "weight": 3,
+   "side": "above",
+   "distance": 413.2
+  },
+  {
+   "kind": "round",
+   "lo": 84800,
+   "hi": 84800,
+   "text": "round number 84,800",
+   "weight": 1,
+   "side": "above",
+   "distance": 287.6
+  },
+  {
+   "kind": "round",
+   "lo": 84700,
+   "hi": 84700,
+   "text": "round number 84,700",
+   "weight": 1,
+   "side": "above",
+   "distance": 187.6
+  },
+  {
+   "kind": "round",
+   "lo": 84600,
+   "hi": 84600,
+   "text": "round number 84,600",
+   "weight": 1,
+   "side": "above",
+   "distance": 87.6
+  },
+  {
+   "kind": "prev_close",
+   "lo": 84512.45,
+   "hi": 84512.45,
+   "text": "previous-day close (Wed 09 Dec)",
+   "weight": 2,
+   "side": "below",
+   "distance": 0.0
+  },
+  {
+   "kind": "round",
+   "lo": 84500,
+   "hi": 84500,
+   "text": "round number 84,500",
+   "weight": 1,
+   "side": "below",
+   "distance": -12.4
+  },
+  {
+   "kind": "round",
+   "lo": 84400,
+   "hi": 84400,
+   "text": "round number 84,400",
+   "weight": 1,
+   "side": "below",
+   "distance": -112.4
+  },
+  {
+   "kind": "old_low",
+   "lo": 84325.91,
+   "hi": 84325.91,
+   "text": "Tue 08 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -186.5
+  },
+  {
+   "kind": "round",
+   "lo": 84300,
+   "hi": 84300,
+   "text": "round number 84,300",
+   "weight": 1,
+   "side": "below",
+   "distance": -212.4
+  },
+  {
+   "kind": "old_high",
+   "lo": 84239.74,
+   "hi": 84239.74,
+   "text": "Mon 07 Dec high",
+   "weight": 1,
+   "side": "below",
+   "distance": -272.7
+  },
+  {
+   "kind": "prev_low",
+   "lo": 84222.16,
+   "hi": 84222.16,
+   "text": "previous-day low (Wed 09 Dec)",
+   "weight": 3,
+   "side": "below",
+   "distance": -290.3
+  },
+  {
+   "kind": "old_high",
+   "lo": 84178.36,
+   "hi": 84178.36,
+   "text": "Fri 04 Dec high",
+   "weight": 1,
+   "side": "below",
+   "distance": -334.1
+  },
+  {
+   "kind": "old_high",
+   "lo": 84176.95,
+   "hi": 84176.95,
+   "text": "Thu 03 Dec high",
+   "weight": 1,
+   "side": "below",
+   "distance": -335.5
+  },
+  {
+   "kind": "old_low",
+   "lo": 83694.59,
+   "hi": 83694.59,
+   "text": "Mon 07 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -817.9
+  }
+ ]
+}
