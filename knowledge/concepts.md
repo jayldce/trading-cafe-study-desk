@@ -90,6 +90,7 @@ Add new concepts as streams are processed; add examples to existing ones rather 
 **23-Oct, what disqualifies one:** a gap is only valid on the **first** tick back into it — "after that it is not valid for us" — and only after a strong move judged by its candles, not a slow grind [▶ 11:16](https://www.youtube.com/watch?v=XLVGnIzQs6U&t=7560s) · [▶ 11:24](https://www.youtube.com/watch?v=XLVGnIzQs6U&t=8040s). A "gap" whose high did not go above the previous high is not an FVG at all [▶ 12:24](https://www.youtube.com/watch?v=XLVGnIzQs6U&t=11640s), and a very large gap is skipped because the stop under it is too wide for the reward. Trigger: a green candle at the first retest, entry above its high.
 **30-Nov, imbalance vs a tradeable gap:** a gap left mid-run is just an imbalance — "don't step in at a random place"; the one worth trading sits at a pullback zone with an order block, usually after a stop hunt. [▶ 13:01](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=13500s) · [▶ 14:49](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=19980s)
 **Disqualified: an FVG inside a range (4-Dec).** He passed on a gap retest with only an 8-point stop because price was range-bound under a stable resistance; inside a range nobody is trapped around the gap. What makes one work, in his words the same afternoon: a pin bar just under the candle where buyers entered, so their stops are taken first, then the reversal [▶ 04:12](https://www.youtube.com/watch?v=VmERzi-6eLg&t=15120s) · [▶ 04:37](https://www.youtube.com/watch?v=VmERzi-6eLg&t=16620s). The Nifty scanner agreed that afternoon: five gap-pullback signals inside an ~80-point box, one at +2R, net −3R.
+**21-Dec, which gap qualifies:** the one left by the candle that *started* the sell-off, when that candle also broke the recent low — the sellers who drove it are the ones offside when price returns, and "they will panic". **Qualifies when** price comes back into it (the 25700 PE at 133–135) and prints one small reversal candle, giving a small stop. **Disqualified when** price merely touches the zone ("not that I act as soon as it arrives"). **Trigger:** above that candle — 145, stop ~130–133.5; it paid +13.45 on his sheet [▶ 10:35](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=5340s) · [▶ 10:38](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=5520s).
 
 ### Bounce strength
 After price falls from a level it usually bounces. If each bounce is **weaker**, expect a breakdown from that same zone. A strong bounce means buyers are defending. After two bounces, a **third test** rarely holds, so don't buy it; wait for the break.
@@ -263,6 +264,7 @@ Some days price coils in a tight range for hours. He stops forcing trades and me
 **Range-day rule (14-Oct, Sensex):** in a range he acts only at its top or bottom with a small-risk candle; in the middle there is no strength, writers "eat the premium" on both sides, and repeated stops are normal. After two losses and a scratch he took nothing from 11:21 to the end of the stream ("today is not the day"). [▶ 14-Oct](https://www.youtube.com/watch?v=nSIAdI3_Gu8&t=9780s)
 **Disqualifier he names (16-Oct, Nifty):** a tight range makes a *failed* breakout more likely than a real one, so he took nothing new after 12:00 although the box held 23,059–23,142 for four hours ("no new trade taken yet" at 14:15). His 11:46 put follow-up inside that box had no index level behind it and no stated exit. [▶ 14:16](https://www.youtube.com/watch?v=Bv8jcPTAKEw&t=18480s)
 **Watch:** [▶ 27-Jul box day](https://www.youtube.com/watch?v=XYoKV_bXMD8&t=4320s) · [▶ 27-Jul idle-screen FOMO](https://www.youtube.com/watch?v=XYoKV_bXMD8&t=4680s)
+**21-Dec example (Nifty, Monday):** after a 130-point first minute the index stayed in an ~80-point box ("50 down and 30 up"). He took seven put trades, all on the 25700 PE (4W / 3L, +47.89 on his sheet), cut stops to 3–4 points once nothing followed through, and called it a capital-preservation day; no call ever offered 1:2 [▶ 11:15](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=7740s) · [▶ 11:45](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=9540s).
 
 ### "Tappa": his word for a bounce
 "Tappa" (टप्पा) is a bounce off a level, like a ball hitting the ground. The first tappa bounces best and each later one is weaker, the same idea as "Bounce strength" above, in his everyday language.
@@ -429,6 +431,7 @@ A reversal always shows a small stop, which is why it feels safe. The real quest
 **Watch:** [▶ 18-Sep 10:33](https://www.youtube.com/watch?v=EPh5qxWEUhU&t=5160s) · [▶ 18-Sep 11:08](https://www.youtube.com/watch?v=EPh5qxWEUhU&t=7260s)
 **30-Nov, a pattern, not a lone pin bar:** against a strong run he wants a W, a rounding bottom or a cup-and-handle, with the neckline break as the trigger — a lone pin bar in a trend is "walking in front of a truck". He pointed at a W with 115 as the level and 137 as the target; chasing every small pin bar costs two or three stops. His one counter-trend put that day (26000 PE above 117, stop 108) lost −6.44. [▶ 12:22](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=11160s) · [▶ 13:11](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=14100s)
 **7–10 Dec refusals in numbers:** 7-Dec, a 34-point-stop put breakout skipped ("I avoid these") on a day whose stops were 5–15 [▶ 7-Dec 12:19](https://www.youtube.com/watch?v=QObAp5WdRjA&t=11520s); 8-Dec, a 25-point-stop call breakout [▶ 8-Dec 13:00](https://www.youtube.com/watch?v=gO4GeGCnMNg&t=13680s); 9-Dec, calls whose stop had to sit at a base 20–55 points below entry, about 1:1 [▶ 9-Dec 09:57](https://www.youtube.com/watch?v=RgxFga1pLR4&t=2880s); 10-Dec, 37–50, 75–80 and 78-point Sensex stops and a 29-point risk for 42 (1:1.5) [▶ 10-Dec 10:40](https://www.youtube.com/watch?v=NKGeanbrMqw&t=4860s). The ceiling he named on Sensex: about ₹35 of risk.
+**21-Dec:** a call breakout above 131 with a 10-point stop for ~1:1.15 refused — "at least 1:2, 1:2.5"; later a call whose "target is right next door" and an 18–20-point stop against a 20-point target, both skipped [▶ 10:59](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=6780s) · [▶ 12:12](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=11160s).
 
 ### Stop size comes from structure, not a % of premium
 **What:** the stop goes where the price action is proven wrong, and he works out that stop *before* entering — if it is too large, he waits for the structure to give a nearer one instead of widening or skipping the rule.
@@ -460,6 +463,7 @@ He stopped trading futures after 2022–23 because the breakeven is about 16 poi
 Declining to trade when conviction is missing is itself a decision, not a missed opportunity. He said it plainly through a dull morning on 21 Sep, while the market offered breakouts that kept failing. The discipline it protects is the one the trade log keeps proving: his losing setups cluster in chop (`range-breakout-direct` 0W/11L, `range-chop-scalps` 0W/3L). [▶ 21-Sep](https://www.youtube.com/watch?v=DrmIRaTPU-A&t=8580s)
 - 6-Oct: after the morning burst he sat out about two hours of mid-market chop, refused to re-enter in consolidation, and took the breakout of the zone he had marked at 12:00. On the same box the course's scanner fired six setups and lost all six. [▶ 12:07](https://www.youtube.com/watch?v=XnCas9JOTJI&t=11040s)
 - 26-Oct: "mid-market" starts after about 10:30 — work fast in the early session, then expect slower moves until the afternoon [▶ 11:16](https://www.youtube.com/watch?v=9o0oTA8q8Eg&t=7920s).
+- 21-Dec, the no-momentum version: when no candle gets a second one in the same direction for 30+ minutes, he trades less and smaller — 3–4-point stops ("if it hits, leave"), part-booking at 10–15 points, no carry-forward. **Disqualified** (back to normal trailing) the moment a strong momentum candle prints [▶ 11:45](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=9540s) · [▶ 13:27](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=15660s).
 
 ### Max-pain drag on expiry morning
 **What:** on expiry day, while the index sits near the max-pain area (the strike where option writers lose least), premiums on both sides bleed without moving, which favours sellers.
@@ -541,6 +545,7 @@ An earlier distribution zone on the option chart (where the last fall began), or
 A 5-minute trader and a 1-minute trader can buy the same zone: the 5-minute version takes a ~60-point Sensex stop for ~100 of reward, the 1-minute version waits for a one-candle stop. Neither is wrong; the stop size, not the zone, decides the quantity. [▶ 8-Oct](https://www.youtube.com/watch?v=kw5L_dY2HPo&t=6180s)
 **3-Nov, the stop chooses the timeframe:** he called the same CE fine for 5-minute traders, whose stop is wider and target bigger, and not for 1-minute traders, who "cannot take stops that big" and must wait for price to come back to the base, accepting the miss. Disqualified: price will not return. [▶ 10:33](https://www.youtube.com/watch?v=9bp-8w-Hx9w&t=5220s)
 **30-Nov, the 1-minute candle shrinks the same trade's stop:** the zone and target were the same, but the 5-minute candle needed ~17 points of risk while the 1-minute green candle needed 5–9 (he quoted 8–9 of risk for 33 of reward to 196, and 8–10 for a 142 target). **Disqualified when** even the 1-minute stop is 15–18 points on a dull day ("not sensible") or the reward is under 1:2 (18 for 36, 10 for 14). [▶ 10:37](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=4860s) · [▶ 11:14](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=7080s) · [▶ 13:58](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=16920s)
+**21-Dec:** the same put level gave a 10–14-point stop on the 1-minute and 17–25 on the 5-minute; the 5-minute trader can accept 17 points for a 178–209 target, but a 1-minute entry with a 20-point stop "makes no sense" — he passes or waits for a smaller candle [▶ 11:33](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=8820s) · [▶ 12:02](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=10560s).
 
 ### Premium erosion is not direction
 On a falling day a CE that keeps making lower lows is losing to the index *and* to time; a PE that fails to make a higher high while spot falls is losing to time too. Don't read a decaying premium as the market turning. [▶ 8-Oct](https://www.youtube.com/watch?v=kw5L_dY2HPo&t=4740s)
@@ -1070,3 +1075,27 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** always, for 1-minute scalps.
 **Trigger:** none.
 **Seen:** [▶ 7-Dec 09:33](https://www.youtube.com/watch?v=QObAp5WdRjA&t=1560s) · [▶ 7-Dec 10:58](https://www.youtube.com/watch?v=QObAp5WdRjA&t=6660s). This matches the knowledge base's own finding that PCR, IV skew and wall distance did not predict the next 30 minutes.
+
+### Who is trapped: sellers stuck at a zone inside a box
+**What:** in a range, he names the price where sell orders are piled up and says the break of it is where the panic comes.
+**Why it works:** sellers who sold at the zone are offside the moment it breaks; their stop-buys (or, for writers, their covering) add fuel in the break direction.
+**Qualifies when:** the zone is a level price has repeatedly stalled at — on 21-Dec he put it at **25,580–25,585** on Nifty, which he read from the chart, not from OI ("highly manipulative" today).
+**Disqualified when:** there is no momentum candle through it; in a sideways market he will not take a big stop just because the zone exists.
+**Trigger:** a candle closing through the zone.
+**Seen:** [▶ 11:54](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=10080s) · OI caveat [▶ 09:47](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=2460s). *Chart check: Monday's untaken equal highs sat at 25,591.30–25,595.95 (12:03–13:30), a few points above his zone.*
+
+### Distribution at the top of a run: wait for the break candle
+**What:** after a 70+ point run in the option, a cluster of about seven small candles at the high is distribution; he waits for the candle that breaks the cluster.
+**Why it works:** traders who sell the stall are trapped when it breaks, and their exits accelerate the move.
+**Qualifies when:** price has run hard into a level and stalls there for several candles (the 25700 PE at 171–172 on 21-Dec).
+**Disqualified when:** price drifts away from the cluster without a breaking candle — no entry "in the middle".
+**Trigger:** the candle that breaks the cluster; stop at that candle's base.
+**Seen:** [▶ 10:21](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=4500s)
+
+### The day low must run at once
+**What:** after price tags the day low he expects an immediate move away; a pause says the move is not sustainable.
+**Why it works:** sellers who just pressed the low are only trapped if the market turns straight back; a pause gives them time and lets the range rebuild.
+**Qualifies when:** price returns to the day low and then breaks out of the small range above it — on 21-Dec the 25700 PE trigger was 153–154.
+**Disqualified when:** price chops at the low ("the market must run immediately, not pause"); then both sides are range-bound and he stands aside, and he will not bottom-catch the range reversal itself.
+**Trigger:** the break candle above the range top (entry 154.57, stop 140.77; +24.30 on his sheet, the day's best).
+**Seen:** [▶ 10:05](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=3540s) · [▶ 10:09](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=3780s)

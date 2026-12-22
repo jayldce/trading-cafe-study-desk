@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-16",
+ "sessions": [
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-14",
+  "2026-12-15"
+ ],
+ "close": 25900.6,
+ "last_session": "2026-12-15",
+ "week_high": 26050.2,
+ "week_low": 25549.9,
+ "closes": {
+  "2026-12-09": 25911.65,
+  "2026-12-10": 25723.3,
+  "2026-12-11": 25941.95,
+  "2026-12-14": 25885.85,
+  "2026-12-15": 25900.6
+ },
+ "nifty_expiry": "2026-12-22",
+ "sensex_expiry": "2026-12-17",
+ "zones": [
+  {
+   "kind": "round",
+   "lo": 26100,
+   "hi": 26100,
+   "text": "round number 26,100",
+   "weight": 1,
+   "side": "above",
+   "distance": 199.4
+  },
+  {
+   "kind": "prev_high",
+   "lo": 26050.2,
+   "hi": 26050.2,
+   "text": "previous-day high (Tue 15 Dec)",
+   "weight": 3,
+   "side": "above",
+   "distance": 149.6
+  },
+  {
+   "kind": "range_high",
+   "lo": 26050.2,
+   "hi": 26050.2,
+   "text": "5-session high",
+   "weight": 2,
+   "side": "above",
+   "distance": 149.6
+  },
+  {
+   "kind": "old_high",
+   "lo": 26046.4,
+   "hi": 26046.4,
+   "text": "Mon 14 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 145.8
+  },
+  {
+   "kind": "old_high",
+   "lo": 26041.85,
+   "hi": 26041.85,
+   "text": "Wed 09 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 141.2
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 26003.45,
+   "hi": 26035.4,
+   "text": "open bear FVG from Tue 15 Dec 09:23",
+   "weight": 2,
+   "side": "above",
+   "distance": 118.8
+  },
+  {
+   "kind": "old_high",
+   "lo": 26008.25,
+   "hi": 26008.25,
+   "text": "Thu 10 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 107.7
+  },
+  {
+   "kind": "round",
+   "lo": 26000,
+   "hi": 26000,
+   "text": "round number 26,000",
+   "weight": 1,
+   "side": "above",
+   "distance": 99.4
+  },
+  {
+   "kind": "old_high",
+   "lo": 25950.35,
+   "hi": 25950.35,
+   "text": "Fri 11 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 49.8
+  },
+  {
+   "kind": "prev_close",
+   "lo": 25900.6,
+   "hi": 25900.6,
+   "text": "previous-day close (Tue 15 Dec)",
+   "weight": 2,
+   "side": "below",
+   "distance": 0.0
+  },
+  {
+   "kind": "round",
+   "lo": 25900,
+   "hi": 25900,
+   "text": "round number 25,900",
+   "weight": 1,
+   "side": "below",
+   "distance": -0.6
+  },
+  {
+   "kind": "old_low",
+   "lo": 25840.2,
+   "hi": 25840.2,
+   "text": "Wed 09 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -60.4
+  },
+  {
+   "kind": "prev_low",
+   "lo": 25815.25,
+   "hi": 25815.25,
+   "text": "previous-day low (Tue 15 Dec)",
+   "weight": 3,
+   "side": "below",
+   "distance": -85.3
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25793.85,
+   "hi": 25807.7,
+   "text": "open bull FVG from Fri 11 Dec 12:36",
+   "weight": 1,
+   "side": "below",
+   "distance": -99.8
+  },
+  {
+   "kind": "round",
+   "lo": 25800,
+   "hi": 25800,
+   "text": "round number 25,800",
+   "weight": 1,
+   "side": "below",
+   "distance": -100.6
+  },
+  {
+   "kind": "old_low",
+   "lo": 25798.1,
+   "hi": 25798.1,
+   "text": "Mon 14 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -102.5
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25751.65,
+   "hi": 25770.2,
+   "text": "open bull FVG from Fri 11 Dec 12:27",
+   "weight": 1,
+   "side": "below",
+   "distance": -139.7
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25746.65,
+   "hi": 25758.15,
+   "text": "open bull FVG from Fri 11 Dec 12:20",
+   "weight": 1,
+   "side": "below",
+   "distance": -148.2
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25726.8,
+   "hi": 25745.85,
+   "text": "open bull FVG from Fri 11 Dec 12:19",
+   "weight": 1,
+   "side": "below",
+   "distance": -164.3
+  },
+  {
+   "kind": "old_low",
+   "lo": 25725.15,
+   "hi": 25725.15,
+   "text": "Thu 10 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -175.4
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25708.0,
+   "hi": 25724.05,
+   "text": "open bull FVG from Fri 11 Dec 12:18",
+   "weight": 1,
+   "side": "below",
+   "distance": -184.6
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25698.85,
+   "hi": 25705.1,
+   "text": "open bull FVG from Fri 11 Dec 12:17",
+   "weight": 1,
+   "side": "below",
+   "distance": -198.6
+  },
+  {
+   "kind": "round",
+   "lo": 25700,
+   "hi": 25700,
+   "text": "round number 25,700",
+   "weight": 1,
+   "side": "below",
+   "distance": -200.6
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25629.95,
+   "hi": 25642.8,
+   "text": "open bull FVG from Fri 11 Dec 09:25",
+   "weight": 1,
+   "side": "below",
+   "distance": -264.2
+  },
+  {
+   "kind": "fvg_bull",
+   "lo": 25598.6,
+   "hi": 25615.25,
+   "text": "open bull FVG from Fri 11 Dec 09:18",
+   "weight": 1,
+   "side": "below",
+   "distance": -293.7
+  },
+  {
+   "kind": "old_low",
+   "lo": 25549.9,
+   "hi": 25549.9,
+   "text": "Fri 11 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -350.7
+  },
+  {
+   "kind": "range_low",
+   "lo": 25549.9,
+   "hi": 25549.9,
+   "text": "5-session low",
+   "weight": 2,
+   "side": "below",
+   "distance": -350.7
+  }
+ ]
+}

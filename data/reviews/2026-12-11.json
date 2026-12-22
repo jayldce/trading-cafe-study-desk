@@ -1,19 +1,19 @@
 {
  "date": "2026-12-11",
  "previous_session": "2026-12-10",
- "open": 25590.349609375,
- "high": 25950.19921875,
+ "open": 25590.35,
+ "high": 25950.35,
  "high_time": "14:16",
- "low": 25551.55078125,
+ "low": 25549.9,
  "low_time": "09:15",
- "close": 25921.80078125,
- "range": 398.6,
- "gap": -132.1,
- "pdh": 26008.150390625,
- "pdl": 25704.44921875,
- "pdc": 25722.44921875,
- "or_high": 25680.349609375,
- "or_low": 25551.55078125,
+ "close": 25941.95,
+ "range": 400.4,
+ "gap": -133.0,
+ "pdh": 26008.25,
+ "pdl": 25704.4,
+ "pdc": 25723.3,
+ "or_high": 25680.85,
+ "or_low": 25549.9,
  "day_type": "trend day up",
  "equal_highs": [
   {
@@ -45,19 +45,19 @@
  "pools": [
   {
    "name": "previous-day high",
-   "level": 26008.15,
+   "level": 26008.25,
    "side": "above",
    "event": null
   },
   {
    "name": "previous-day low",
-   "level": 25704.45,
+   "level": 25704.4,
    "side": "above",
    "event": {
     "time": "09:31",
     "i": 16,
-    "extreme": 25724.75,
-    "beyond_by": 20.3,
+    "extreme": 25724.9,
+    "beyond_by": 20.5,
     "kind": "break",
     "failed": "10:15",
     "failed_i": 60
@@ -65,13 +65,13 @@
   },
   {
    "name": "opening-range high",
-   "level": 25680.35,
+   "level": 25680.85,
    "side": "above",
    "event": {
     "time": "09:30",
     "i": 15,
-    "extreme": 25724.75,
-    "beyond_by": 44.4,
+    "extreme": 25724.9,
+    "beyond_by": 44.1,
     "kind": "break",
     "failed": null,
     "failed_i": null
@@ -79,19 +79,19 @@
   },
   {
    "name": "opening-range low",
-   "level": 25551.55,
+   "level": 25549.9,
    "side": "below",
    "event": null
   },
   {
    "name": "previous-day close (gap fill)",
-   "level": 25722.45,
+   "level": 25723.3,
    "side": "above",
    "event": {
     "time": "09:32",
     "i": 17,
-    "extreme": 25724.75,
-    "beyond_by": 2.3,
+    "extreme": 25724.9,
+    "beyond_by": 1.6,
     "kind": "sweep",
     "reversal": null
    }
@@ -103,8 +103,8 @@
    "event": {
     "time": "12:18",
     "i": 183,
-    "extreme": 25765.45,
-    "beyond_by": 52.1,
+    "extreme": 25765.6,
+    "beyond_by": 52.3,
     "kind": "break",
     "failed": null,
     "failed_i": null
@@ -129,8 +129,8 @@
    "event": {
     "time": "09:18",
     "i": 3,
-    "extreme": 25670.2,
-    "beyond_by": 70.2,
+    "extreme": 25672.55,
+    "beyond_by": 72.5,
     "kind": "break",
     "failed": null,
     "failed_i": null
@@ -143,8 +143,8 @@
    "event": {
     "time": "09:31",
     "i": 16,
-    "extreme": 25724.75,
-    "beyond_by": 24.8,
+    "extreme": 25724.9,
+    "beyond_by": 24.9,
     "kind": "break",
     "failed": "10:15",
     "failed_i": 60
@@ -157,8 +157,8 @@
    "event": {
     "time": "12:36",
     "i": 201,
-    "extreme": 25830.2,
-    "beyond_by": 30.2,
+    "extreme": 25831.1,
+    "beyond_by": 31.1,
     "kind": "break",
     "failed": null,
     "failed_i": null
@@ -191,10 +191,10 @@
    "dir": "down",
    "range": 25.9,
    "x_atr": 2.2,
-   "o": 25731.25,
-   "c": 25706.80078125,
+   "o": 25731.0,
+   "c": 25707.2,
    "h": 25732.25,
-   "l": 25706.349609375
+   "l": 25706.35
   },
   {
    "i": 96,
@@ -202,20 +202,20 @@
    "dir": "up",
    "range": 20.1,
    "x_atr": 2.4,
-   "o": 25640.150390625,
-   "c": 25655.05078125,
-   "h": 25658.150390625,
-   "l": 25638.099609375
+   "o": 25640.0,
+   "c": 25655.3,
+   "h": 25658.15,
+   "l": 25638.1
   },
   {
    "i": 102,
    "time": "10:57",
    "dir": "up",
    "range": 30.2,
-   "x_atr": 3.4,
-   "o": 25649.400390625,
-   "c": 25672.75,
-   "h": 25678.19921875,
+   "x_atr": 3.3,
+   "o": 25648.0,
+   "c": 25672.8,
+   "h": 25678.2,
    "l": 25648.0
   },
   {
@@ -224,21 +224,21 @@
    "dir": "up",
    "range": 21.7,
    "x_atr": 2.3,
-   "o": 25706.05078125,
-   "c": 25725.0,
-   "h": 25726.80078125,
-   "l": 25705.099609375
+   "o": 25705.8,
+   "c": 25725.55,
+   "h": 25726.8,
+   "l": 25705.1
   },
   {
    "i": 184,
    "time": "12:19",
    "dir": "up",
-   "range": 22.4,
+   "range": 22.6,
    "x_atr": 2.2,
-   "o": 25725.55078125,
-   "c": 25746.44921875,
-   "h": 25746.5,
-   "l": 25724.05078125
+   "o": 25725.0,
+   "c": 25746.65,
+   "h": 25746.65,
+   "l": 25724.05
   },
   {
    "i": 192,
@@ -246,32 +246,32 @@
    "dir": "up",
    "range": 23.8,
    "x_atr": 2.0,
-   "o": 25750.0,
-   "c": 25771.44921875,
-   "h": 25772.150390625,
-   "l": 25748.349609375
+   "o": 25749.7,
+   "c": 25771.8,
+   "h": 25772.15,
+   "l": 25748.35
   },
   {
    "i": 201,
    "time": "12:36",
    "dir": "up",
-   "range": 26.9,
-   "x_atr": 2.7,
-   "o": 25787.400390625,
-   "c": 25807.55078125,
+   "range": 27.0,
+   "x_atr": 2.6,
+   "o": 25787.55,
+   "c": 25807.55,
    "h": 25808.25,
-   "l": 25781.30078125
+   "l": 25781.3
   },
   {
    "i": 202,
    "time": "12:37",
    "dir": "up",
-   "range": 22.6,
-   "x_atr": 2.1,
-   "o": 25807.55078125,
-   "c": 25828.44921875,
-   "h": 25830.19921875,
-   "l": 25807.55078125
+   "range": 23.4,
+   "x_atr": 2.2,
+   "o": 25807.7,
+   "c": 25827.55,
+   "h": 25831.1,
+   "l": 25807.7
   },
   {
    "i": 291,
@@ -279,9 +279,9 @@
    "dir": "up",
    "range": 17.8,
    "x_atr": 2.1,
-   "o": 25925.30078125,
-   "c": 25938.099609375,
-   "h": 25942.05078125,
+   "o": 25924.35,
+   "c": 25937.1,
+   "h": 25942.05,
    "l": 25924.25
   },
   {
@@ -290,10 +290,21 @@
    "dir": "up",
    "range": 19.8,
    "x_atr": 2.1,
-   "o": 25894.80078125,
-   "c": 25909.19921875,
-   "h": 25910.55078125,
-   "l": 25890.80078125
+   "o": 25893.55,
+   "c": 25909.65,
+   "h": 25910.55,
+   "l": 25890.8
+  },
+  {
+   "i": 347,
+   "time": "15:02",
+   "dir": "down",
+   "range": 13.0,
+   "x_atr": 2.0,
+   "o": 25915.0,
+   "c": 25902.85,
+   "h": 25915.85,
+   "l": 25902.85
   }
  ],
  "fvgs": [
@@ -313,8 +324,8 @@
    "i": 5,
    "kind": "bull",
    "lo": 25639.0,
-   "hi": 25650.2,
-   "size": 11.2,
+   "hi": 25650.4,
+   "size": 11.4,
    "from_displacement": false,
    "first_touch": "09:22",
    "filled": "09:22"
@@ -336,7 +347,7 @@
    "kind": "bull",
    "lo": 25629.95,
    "hi": 25642.8,
-   "size": 12.9,
+   "size": 12.8,
    "from_displacement": false,
    "first_touch": "10:45",
    "filled": null
@@ -356,9 +367,9 @@
    "time": "09:30",
    "i": 15,
    "kind": "bull",
-   "lo": 25680.35,
+   "lo": 25680.85,
    "hi": 25693.3,
-   "size": 13.0,
+   "size": 12.5,
    "from_displacement": false,
    "first_touch": "09:34",
    "filled": "09:37"
@@ -369,7 +380,7 @@
    "kind": "bear",
    "lo": 25699.3,
    "hi": 25713.45,
-   "size": 14.1,
+   "size": 14.2,
    "from_displacement": false,
    "first_touch": "09:37",
    "filled": "09:40"
@@ -445,8 +456,8 @@
    "i": 55,
    "kind": "bear",
    "lo": 25735.3,
-   "hi": 25741.15,
-   "size": 5.8,
+   "hi": 25741.55,
+   "size": 6.2,
    "from_displacement": false,
    "first_touch": "12:19",
    "filled": "12:19"
@@ -468,7 +479,7 @@
    "kind": "bear",
    "lo": 25691.7,
    "hi": 25706.35,
-   "size": 14.7,
+   "size": 14.6,
    "from_displacement": false,
    "first_touch": "10:17",
    "filled": "10:19"
@@ -490,7 +501,7 @@
    "kind": "bear",
    "lo": 25689.6,
    "hi": 25695.95,
-   "size": 6.3,
+   "size": 6.4,
    "from_displacement": false,
    "first_touch": "11:03",
    "filled": "11:43"
@@ -510,9 +521,9 @@
    "time": "10:43",
    "i": 88,
    "kind": "bear",
-   "lo": 25653.6,
+   "lo": 25653.15,
    "hi": 25658.75,
-   "size": 5.2,
+   "size": 5.6,
    "from_displacement": false,
    "first_touch": "10:51",
    "filled": "10:57"
@@ -532,20 +543,20 @@
    "time": "10:57",
    "i": 102,
    "kind": "bull",
-   "lo": 25646.8,
+   "lo": 25649.4,
    "hi": 25665.6,
-   "size": 18.8,
+   "size": 16.2,
    "from_displacement": true,
    "first_touch": "11:00",
-   "filled": "11:13"
+   "filled": "11:12"
   },
   {
    "time": "11:10",
    "i": 115,
    "kind": "bear",
    "lo": 25660.05,
-   "hi": 25676.4,
-   "size": 16.3,
+   "hi": 25676.45,
+   "size": 16.4,
    "from_displacement": false,
    "first_touch": "11:19",
    "filled": "11:22"
@@ -599,8 +610,8 @@
    "i": 146,
    "kind": "bull",
    "lo": 25671.1,
-   "hi": 25675.4,
-   "size": 4.3,
+   "hi": 25675.3,
+   "size": 4.2,
    "from_displacement": false,
    "first_touch": null,
    "filled": null
@@ -611,7 +622,7 @@
    "kind": "bull",
    "lo": 25689.2,
    "hi": 25695.55,
-   "size": 6.4,
+   "size": 6.3,
    "from_displacement": false,
    "first_touch": "11:48",
    "filled": "11:49"
@@ -622,7 +633,7 @@
    "kind": "bull",
    "lo": 25697.8,
    "hi": 25702.15,
-   "size": 4.3,
+   "size": 4.4,
    "from_displacement": false,
    "first_touch": "12:10",
    "filled": "12:10"
@@ -655,7 +666,7 @@
    "kind": "bull",
    "lo": 25708.0,
    "hi": 25724.05,
-   "size": 16.1,
+   "size": 16.0,
    "from_displacement": true,
    "first_touch": null,
    "filled": null
@@ -675,9 +686,9 @@
    "time": "12:20",
    "i": 185,
    "kind": "bull",
-   "lo": 25746.5,
-   "hi": 25757.8,
-   "size": 11.3,
+   "lo": 25746.65,
+   "hi": 25758.15,
+   "size": 11.5,
    "from_displacement": false,
    "first_touch": "12:22",
    "filled": "12:22"
@@ -709,8 +720,8 @@
    "i": 201,
    "kind": "bull",
    "lo": 25793.85,
-   "hi": 25807.55,
-   "size": 13.7,
+   "hi": 25807.7,
+   "size": 13.9,
    "from_displacement": true,
    "first_touch": null,
    "filled": null
@@ -721,7 +732,7 @@
    "kind": "bull",
    "lo": 25808.25,
    "hi": 25816.8,
-   "size": 8.6,
+   "size": 8.5,
    "from_displacement": true,
    "first_touch": "12:39",
    "filled": null
@@ -731,8 +742,8 @@
    "i": 211,
    "kind": "bull",
    "lo": 25826.15,
-   "hi": 25834.8,
-   "size": 8.7,
+   "hi": 25834.95,
+   "size": 8.8,
    "from_displacement": false,
    "first_touch": null,
    "filled": null
@@ -741,9 +752,9 @@
    "time": "12:47",
    "i": 212,
    "kind": "bull",
-   "lo": 25835.1,
+   "lo": 25835.2,
    "hi": 25844.35,
-   "size": 9.2,
+   "size": 9.1,
    "from_displacement": false,
    "first_touch": "12:52",
    "filled": null
@@ -764,8 +775,8 @@
    "i": 220,
    "kind": "bull",
    "lo": 25854.3,
-   "hi": 25860.9,
-   "size": 6.6,
+   "hi": 25861.2,
+   "size": 6.9,
    "from_displacement": false,
    "first_touch": "13:01",
    "filled": "13:02"
@@ -863,8 +874,8 @@
    "i": 288,
    "kind": "bull",
    "lo": 25901.35,
-   "hi": 25913.55,
-   "size": 12.2,
+   "hi": 25913.8,
+   "size": 12.5,
    "from_displacement": false,
    "first_touch": "14:29",
    "filled": "14:31"
@@ -884,12 +895,12 @@
    "time": "14:06",
    "i": 291,
    "kind": "bull",
-   "lo": 25925.0,
+   "lo": 25925.35,
    "hi": 25935.35,
-   "size": 10.3,
+   "size": 10.0,
    "from_displacement": true,
    "first_touch": "14:08",
-   "filled": "14:11"
+   "filled": "14:10"
   },
   {
    "time": "14:29",
@@ -897,7 +908,7 @@
    "kind": "bear",
    "lo": 25913.55,
    "hi": 25922.2,
-   "size": 8.6,
+   "size": 8.7,
    "from_displacement": false,
    "first_touch": "14:40",
    "filled": "14:47"
@@ -930,8 +941,8 @@
    "kind": "bear",
    "lo": 25906.55,
    "hi": 25911.9,
-   "size": 5.3,
-   "from_displacement": false,
+   "size": 5.4,
+   "from_displacement": true,
    "first_touch": "15:04",
    "filled": "15:06"
   }
@@ -940,8 +951,8 @@
   {
    "i": 0,
    "time": "09:15",
-   "price": 25551.55,
-   "text": "day low 25,551.55",
+   "price": 25549.9,
+   "text": "day low 25,549.90",
    "score": 2,
    "where": "below",
    "n": 1
@@ -949,7 +960,7 @@
   {
    "i": 15,
    "time": "09:30",
-   "price": 25724.75,
+   "price": 25724.9,
    "text": "break of the opening-range high; break of the previous-day low; sweep of the previous-day close (gap fill)",
    "score": 4.0,
    "where": "above",
@@ -977,7 +988,7 @@
    "i": 102,
    "time": "10:57",
    "price": 25678.2,
-   "text": "impulse candle up (30.2 pts, 3.4x normal)",
+   "text": "impulse candle up (30.2 pts, 3.3x normal)",
    "score": 2,
    "where": "above",
    "n": 5
@@ -985,7 +996,7 @@
   {
    "i": 183,
    "time": "12:18",
-   "price": 25765.45,
+   "price": 25765.6,
    "text": "break of the equal highs 25,710.1\u201325,713.3",
    "score": 3,
    "where": "above",
@@ -995,7 +1006,7 @@
    "i": 201,
    "time": "12:36",
    "price": 25808.25,
-   "text": "impulse candle up (26.9 pts, 2.7x normal)",
+   "text": "impulse candle up (27.0 pts, 2.6x normal)",
    "score": 2,
    "where": "above",
    "n": 7
@@ -1018,20 +1029,20 @@
    "i": 59,
    "time": "10:14",
    "dir": "short",
-   "entry": 25706.8,
-   "stop": 25733.25,
-   "risk": 26.4,
+   "entry": 25707.2,
+   "stop": 25736.3,
+   "risk": 29.1,
    "text": "sweep of the previous-day close (gap fill), then a 25.9-pt reversal candle",
    "result": "target",
    "r": 2.0,
-   "exit": 25653.9,
+   "exit": 25649.0,
    "exit_time": "10:38",
-   "target": 25653.9,
-   "mfe_r": 2.29,
+   "target": 25649.0,
+   "mfe_r": 2.09,
    "r_by_target": {
     "1": 1,
     "2": 2,
-    "3": 1.35
+    "3": 1.25
    },
    "n": 1
   },
@@ -1044,7 +1055,7 @@
    "entry": 25648.15,
    "stop": 25635.15,
    "risk": 13.0,
-   "text": "pullback into the bull gap 25,647\u201325,666 (10:57), filled to 25,647 and confirmed by the 11:17 candle",
+   "text": "pullback into the bull gap 25,649\u201325,666 (10:57), filled to 25,649 and confirmed by the 11:17 candle",
    "result": "target",
    "r": 2.0,
    "exit": 25674.15,
@@ -1073,7 +1084,7 @@
    "exit": 25922.15,
    "exit_time": "14:29",
    "target": 25956.95,
-   "mfe_r": 1.42,
+   "mfe_r": 1.43,
    "r_by_target": {
     "1": 1,
     "2": -1.0,
