@@ -93,6 +93,7 @@ Add new concepts as streams are processed; add examples to existing ones rather 
 **30-Nov, imbalance vs a tradeable gap:** a gap left mid-run is just an imbalance — "don't step in at a random place"; the one worth trading sits at a pullback zone with an order block, usually after a stop hunt. [▶ 13:01](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=13500s) · [▶ 14:49](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=19980s)
 **Disqualified: an FVG inside a range (4-Dec).** He passed on a gap retest with only an 8-point stop because price was range-bound under a stable resistance; inside a range nobody is trapped around the gap. What makes one work, in his words the same afternoon: a pin bar just under the candle where buyers entered, so their stops are taken first, then the reversal [▶ 04:12](https://www.youtube.com/watch?v=VmERzi-6eLg&t=15120s) · [▶ 04:37](https://www.youtube.com/watch?v=VmERzi-6eLg&t=16620s). The Nifty scanner agreed that afternoon: five gap-pullback signals inside an ~80-point box, one at +2R, net −3R.
 **21-Dec, which gap qualifies:** the one left by the candle that *started* the sell-off, when that candle also broke the recent low — the sellers who drove it are the ones offside when price returns, and "they will panic". **Qualifies when** price comes back into it (the 25700 PE at 133–135) and prints one small reversal candle, giving a small stop. **Disqualified when** price merely touches the zone ("not that I act as soon as it arrives"). **Trigger:** above that candle — 145, stop ~130–133.5; it paid +13.45 on his sheet [▶ 10:35](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=5340s) · [▶ 10:38](https://www.youtube.com/watch?v=-L_mrBVgg5s&t=5520s).
+**23-Dec, a loss that shows the missing filter:** "no blind entry" in the 82900 PE's gap, only above a green candle's high (264, stop 235). The candle came and the trade still lost about 15. The gap was on the option only: Sensex had turned up at 13:43 and kept rising, so the candle confirmed the zone but not the direction. [▶ 23-Dec 14:05](https://www.youtube.com/watch?v=LTmUZH1oijI&t=17040s) · [▶ 23-Dec 14:06](https://www.youtube.com/watch?v=LTmUZH1oijI&t=17100s)
 
 ### Bounce strength
 After price falls from a level it usually bounces. If each bounce is **weaker**, expect a breakdown from that same zone. A strong bounce means buyers are defending. After two bounces, a **third test** rarely holds, so don't buy it; wait for the break.
@@ -539,6 +540,7 @@ Enter where the market first stalls at an earlier supply or demand zone, with th
 
 ### Distribution and accumulation zones wear out
 An earlier distribution (selling) or accumulation (buying) zone reacts well the first time or two price returns to it; each further test weakens it, because the orders that defended it have been used up. [▶ 10:23](https://www.youtube.com/watch?v=XnCas9JOTJI&t=4800s)
+**23-Dec, the count:** first move, then the first tap (which removes the weak hands) is the trade; **disqualified on the third visit**, "weak support". Work the higher high instead. [▶ 23-Dec 11:04](https://www.youtube.com/watch?v=LTmUZH1oijI&t=6180s)
 
 ### Tussle zone (CE and PE both stuck)
 When the call and the put are both sitting at key zones on their own charts, neither side has won yet ("tussle-muscle"). He waits for the fight to resolve and joins whichever side breaks out, rather than guessing. On 7-Oct the 72900 PE trade came out of such a zone. [▶ 11:47](https://www.youtube.com/watch?v=F-PdJ_DvsDY&t=9600s)
@@ -595,6 +597,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Trigger:** the first green candle or pin bar at the pullback level, then above its high.
 **Tension with "Enter above the higher high":** that concept takes the higher high when a rejection wick makes the stop small; this one refuses it when the stop is not. The plotted higher-high put he offered anyway at 12:55 (above 200, SL 183) lost −17.33 on a reversal wick.
 **Seen:** [▶ 12:59](https://www.youtube.com/watch?v=dDZg2d5JxLk&t=13020s) · [▶ 13:30](https://www.youtube.com/watch?v=dDZg2d5JxLk&t=14940s) · [▶ 14:03](https://www.youtube.com/watch?v=dDZg2d5JxLk&t=16860s)
+**23-Dec example (Sensex 82300 CE, +61):** the swing high was gone and he still refused the run, because a stop at 405 was too far from there. Zone 415–395, a pin-bar candle, entry 420.61, stop 404. When the next pullback did not come he offered the higher high above 472 instead, and that one faded under its stop. [▶ 23-Dec 11:36](https://www.youtube.com/watch?v=LTmUZH1oijI&t=8100s) · [▶ 23-Dec 11:40](https://www.youtube.com/watch?v=LTmUZH1oijI&t=8340s) · [▶ 23-Dec 11:54](https://www.youtube.com/watch?v=LTmUZH1oijI&t=9180s)
 
 ### Counter-trend trades only tiny (Trade Circuit)
 **What:** he picks call or put from the 1-hour, 15-minute and 5-minute structure; the side against the short-term trend is a small, quick, optional trade.
@@ -692,6 +695,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** you try to take it on the pullback ("let it go up and form a base first"), or the bounce is large enough that its low is far from price.
 **Trigger:** price trades through the bounce candle's high — above 110, stop at that candle's low, target 139.67; the 13:01 frame shows 145.
 **Seen:** [▶ 12:51](https://www.youtube.com/watch?v=az8Ezg6JWks&t=13620s) · [▶ 12:53](https://www.youtube.com/watch?v=az8Ezg6JWks&t=13740s)
+**23-Dec, who makes the bounce:** sellers who sold the put at 400–500 have hit their targets and must buy back, so an oversold option jumps without any change of trend. He wanted a W and then the price above it (about 274) for 23 points of risk against 55–60. **Disqualified when** it is one bottom candle with no W. That entry was never taken; the later close above 265 was. [▶ 23-Dec 12:51](https://www.youtube.com/watch?v=LTmUZH1oijI&t=12600s) · [▶ 23-Dec 12:54](https://www.youtube.com/watch?v=LTmUZH1oijI&t=12780s)
 
 ### Pick the leg with the better reward-to-risk
 **What:** at any moment both the call and the put have a pivot (27-Oct: CE 170, PE 168); he watches the leg holding above its pivot and trades the other only once the first loses its own.
@@ -812,6 +816,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Trigger:** the confirmation candle closing back above the base, then above its high.
 **Seen:** [▶ 6-Nov 10:22 "liquidity = a strong candle under where your stops are"](https://www.youtube.com/watch?v=1zd7Hk4lSqY&t=3120s) · [▶ 6-Nov 10:27 "wait for a shake-out"](https://www.youtube.com/watch?v=1zd7Hk4lSqY&t=3420s) · [▶ 6-Nov 10:30](https://www.youtube.com/watch?v=1zd7Hk4lSqY&t=3600s)
 **30-Nov example:** he pointed at stops stacked under the put's 114–117 base, under a recent higher high, and said big players take that liquidity first, then price runs with no pause because the selling has been used up. **Disqualified when** the sweep zone has already been used once ("my one attempt is done"), the move down keeps closing strongly below, or the stop needs more than ~10 points. **Trigger:** a pin bar or reversal candle after the sweep. [▶ 14:18](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=18120s) · [▶ 14:22](https://www.youtube.com/watch?v=O2Xngqz7_b4&t=18360s)
+**23-Dec, the cleanest example (Sensex 82500 PE, +33):** a fresh higher high left the last-leg buyers' stops at 235–230. **Disqualified when** those stops have not been hit yet ("until the panic point is hit, no fun in working"), even though price was already bouncing. **Trigger:** above the bullish candle after the dip, 251–252, 16 points of risk. [▶ 23-Dec 10:51](https://www.youtube.com/watch?v=LTmUZH1oijI&t=5400s) · [▶ 23-Dec 10:52](https://www.youtube.com/watch?v=LTmUZH1oijI&t=5460s) · [▶ 23-Dec 11:00](https://www.youtube.com/watch?v=LTmUZH1oijI&t=5940s)
 
 ### Who is trapped: sellers inside a red-volume up candle
 **What:** a one-minute option candle where sell volume beats buy volume (he read **300 against 180**) yet price closes higher means the sellers are trapped; that candle's base becomes a zone price comes back to.
@@ -909,6 +914,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Seen:** [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=3060s) · [▶ 26-Nov](https://www.youtube.com/watch?v=tttKzpfbIug&t=7740s) · [▶ 18-Nov](https://www.youtube.com/watch?v=pkfmjmFKvvw&t=16320s)
 **2-Dec examples he skipped:** 70 of risk for about the same reward, 66 for 92, 60 to the day low, 30 for 38. The skipped put then ran from about 457 to 502 [▶ 10:00](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=3180s) · [▶ 10:54](https://www.youtube.com/watch?v=JhaDnQn4ypY&t=6420s).
 **22-Dec (Nifty):** he passed on 27 points of risk for 47 on the put unless one or two small candles cut the stop, and on five green candles in a row where reward was only about equal to risk. [▶ 09:41](https://www.youtube.com/watch?v=2IsT7ifNrCY&t=2100s) · [▶ 10:32](https://www.youtube.com/watch?v=2IsT7ifNrCY&t=5160s)
+**23-Dec (Sensex):** 30–35 points was the ceiling on the opening put, and never a stop carried below the day low; a put already about 100 points above its consolidation was refused until it pulled back or built a small base. [▶ 23-Dec 09:45](https://www.youtube.com/watch?v=LTmUZH1oijI&t=1440s) · [▶ 23-Dec 10:11](https://www.youtube.com/watch?v=LTmUZH1oijI&t=3000s)
 
 ### Early-morning running-candle entry (first 10–15 minutes only)
 **What:** at 09:20–09:30 he enters just above a named level or the last closed candle without waiting for the close, in reduced size, then trails fast.
@@ -933,6 +939,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** no shake-out below the level first; mid-market breakouts ("sabse tricky"); no green candle at the zone ("ignore it completely").
 **Trigger:** first small green candle in the zone, entry above its high, stop under its low.
 **Seen:** [▶ 26-Nov](https://www.youtube.com/watch?v=tttKzpfbIug&t=2160s) · [▶ 23-Nov](https://www.youtube.com/watch?v=C5e8z7Q6ets&t=12960s) · [▶ 25-Nov](https://www.youtube.com/watch?v=z5aBqWEqk5o&t=1140s)
+**23-Dec, the plan in numbers (Sensex 82500 PE, not triggered):** he wanted 290 to break first, because a close above it "invites" fresh buyers whose stops sit under the swing low. **Qualifies when** price goes above 290, falls back through those stops and then makes a higher high. **Disqualified when** 290 never breaks: no strength, so no pullback worth buying. [▶ 23-Dec 12:14](https://www.youtube.com/watch?v=LTmUZH1oijI&t=10380s)
 
 ### Mid-day breakouts spike and fizzle (18-Nov)
 **What:** breakouts between roughly 11:00 and 14:00 spike and fade; all three of 18-Nov's post-11:00 trades lost.
@@ -1087,6 +1094,7 @@ He doesn't trade trendline breaks: he wants a real support or base close to pric
 **Disqualified when:** always, for 1-minute scalps.
 **Trigger:** none.
 **Seen:** [▶ 7-Dec 09:33](https://www.youtube.com/watch?v=QObAp5WdRjA&t=1560s) · [▶ 7-Dec 10:58](https://www.youtube.com/watch?v=QObAp5WdRjA&t=6660s). This matches the knowledge base's own finding that PCR, IV skew and wall distance did not predict the next 30 minutes.
+**23-Dec:** after a half-hour fall the OI data reads bearish, and after a V-shaped recovery it reads positive half an hour later; it repeats the move rather than leading it. [▶ 23-Dec 10:15](https://www.youtube.com/watch?v=LTmUZH1oijI&t=3240s)
 
 ### Who is trapped: sellers stuck at a zone inside a box
 **What:** in a range, he names the price where sell orders are piled up and says the break of it is where the panic comes.
