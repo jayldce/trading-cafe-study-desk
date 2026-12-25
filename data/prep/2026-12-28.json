@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-28",
+ "sessions": [
+  "2026-12-18",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "close": 25280.400390625,
+ "last_session": "2026-12-24",
+ "week_high": 25808.400390625,
+ "week_low": 25247.94921875,
+ "closes": {
+  "2026-12-18": 25808.1,
+  "2026-12-21": 25553.7,
+  "2026-12-22": 25446.15,
+  "2026-12-23": 25459.95,
+  "2026-12-24": 25280.4
+ },
+ "nifty_expiry": "2026-12-29",
+ "sensex_expiry": "2026-12-31",
+ "zones": [
+  {
+   "kind": "fvg_bear",
+   "lo": 25621.7,
+   "hi": 25639.5,
+   "text": "open bear FVG from Mon 21 Dec 09:58",
+   "weight": 1,
+   "side": "above",
+   "distance": 350.2
+  },
+  {
+   "kind": "old_high",
+   "lo": 25609.05,
+   "hi": 25609.05,
+   "text": "Tue 22 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 328.7
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25519.6,
+   "hi": 25554.3,
+   "text": "open bear FVG from Tue 22 Dec 09:18",
+   "weight": 1,
+   "side": "above",
+   "distance": 256.5
+  },
+  {
+   "kind": "old_low",
+   "lo": 25543.4,
+   "hi": 25543.4,
+   "text": "Fri 18 Dec low",
+   "weight": 1,
+   "side": "above",
+   "distance": 263.0
+  },
+  {
+   "kind": "old_low",
+   "lo": 25532.95,
+   "hi": 25532.95,
+   "text": "Mon 21 Dec low",
+   "weight": 1,
+   "side": "above",
+   "distance": 252.5
+  },
+  {
+   "kind": "old_high",
+   "lo": 25517.2,
+   "hi": 25517.2,
+   "text": "Wed 23 Dec high",
+   "weight": 1,
+   "side": "above",
+   "distance": 236.8
+  },
+  {
+   "kind": "round",
+   "lo": 25500,
+   "hi": 25500,
+   "text": "round number 25,500",
+   "weight": 1,
+   "side": "above",
+   "distance": 219.6
+  },
+  {
+   "kind": "prev_high",
+   "lo": 25496.1,
+   "hi": 25496.1,
+   "text": "previous-day high (Thu 24 Dec)",
+   "weight": 3,
+   "side": "above",
+   "distance": 215.7
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25443.8,
+   "hi": 25450.7,
+   "text": "open bear FVG from Thu 24 Dec 09:38",
+   "weight": 2,
+   "side": "above",
+   "distance": 166.8
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25402.2,
+   "hi": 25412.85,
+   "text": "open bear FVG from Thu 24 Dec 09:45",
+   "weight": 2,
+   "side": "above",
+   "distance": 127.1
+  },
+  {
+   "kind": "round",
+   "lo": 25400,
+   "hi": 25400,
+   "text": "round number 25,400",
+   "weight": 1,
+   "side": "above",
+   "distance": 119.6
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25348.8,
+   "hi": 25355.3,
+   "text": "open bear FVG from Thu 24 Dec 11:28",
+   "weight": 2,
+   "side": "above",
+   "distance": 71.6
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25314.65,
+   "hi": 25321.0,
+   "text": "open bear FVG from Thu 24 Dec 13:28",
+   "weight": 2,
+   "side": "above",
+   "distance": 37.4
+  },
+  {
+   "kind": "old_low",
+   "lo": 25312.5,
+   "hi": 25312.5,
+   "text": "Wed 23 Dec low",
+   "weight": 1,
+   "side": "above",
+   "distance": 32.1
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25305.0,
+   "hi": 25312.35,
+   "text": "open bear FVG from Thu 24 Dec 13:29",
+   "weight": 2,
+   "side": "above",
+   "distance": 28.3
+  },
+  {
+   "kind": "fvg_bear",
+   "lo": 25284.85,
+   "hi": 25300.6,
+   "text": "open bear FVG from Thu 24 Dec 13:30",
+   "weight": 2,
+   "side": "above",
+   "distance": 12.3
+  },
+  {
+   "kind": "round",
+   "lo": 25300,
+   "hi": 25300,
+   "text": "round number 25,300",
+   "weight": 1,
+   "side": "above",
+   "distance": 19.6
+  },
+  {
+   "kind": "prev_close",
+   "lo": 25280.4,
+   "hi": 25280.4,
+   "text": "previous-day close (Thu 24 Dec)",
+   "weight": 2,
+   "side": "below",
+   "distance": 0.0
+  },
+  {
+   "kind": "prev_low",
+   "lo": 25253.45,
+   "hi": 25253.45,
+   "text": "previous-day low (Thu 24 Dec)",
+   "weight": 3,
+   "side": "below",
+   "distance": -27.0
+  },
+  {
+   "kind": "old_low",
+   "lo": 25247.95,
+   "hi": 25247.95,
+   "text": "Tue 22 Dec low",
+   "weight": 1,
+   "side": "below",
+   "distance": -32.5
+  },
+  {
+   "kind": "range_low",
+   "lo": 25247.95,
+   "hi": 25247.95,
+   "text": "5-session low",
+   "weight": 2,
+   "side": "below",
+   "distance": -32.5
+  },
+  {
+   "kind": "round",
+   "lo": 25200,
+   "hi": 25200,
+   "text": "round number 25,200",
+   "weight": 1,
+   "side": "below",
+   "distance": -80.4
+  },
+  {
+   "kind": "round",
+   "lo": 25100,
+   "hi": 25100,
+   "text": "round number 25,100",
+   "weight": 1,
+   "side": "below",
+   "distance": -180.4
+  },
+  {
+   "kind": "round",
+   "lo": 25000,
+   "hi": 25000,
+   "text": "round number 25,000",
+   "weight": 1,
+   "side": "below",
+   "distance": -280.4
+  }
+ ]
+}
